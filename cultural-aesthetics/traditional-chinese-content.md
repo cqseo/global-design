@@ -1,0 +1,4 @@
+# Taiwan / Hong Kong content discovery: early dossier
+Sources: https://www.popdaily.com.tw/ ; https://www.pinkoi.com/ ; https://www.hk01.com/ (partial retrieval), 2026-12-10.
+Observed Taiwan examples use local Traditional Chinese categories, seasonal topics, gifting vocabulary, editorial/creator distinctions and localized policy navigation. HK01 extraction shows topic categories but many incomplete entries; insufficient for design claims.
+Hypotheses: use zh-Hant-TW and zh-Hant-HK as distinct language/locale settings, preserve route when switching, test natural wording with native reviewers, build sharing and seasonal content around real user context. Avoid assuming a uniform aesthetic or gender preference. Respect typography glyph coverage, privacy, actual dates and currency. Verify with comparable products, not just media and commerce examples.

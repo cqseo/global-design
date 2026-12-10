@@ -1,0 +1,4 @@
+# Nordic calendar utility: Finland / Sweden (initial E1 dossier)
+Sources: https://www.nimipaivat.fi/ ; https://almanakka.helsinki.fi/ ; https://kalender.se/ (accessed 2026-12-10; Swedish snapshot older). Compare real task structure rather than stereotypes.
+Observed: Finnish daily name lookup, prior/next days and multiple name categories; university almanac explicitly provides rights and API navigation; Swedish calendar groups dates by week with local name days and themes.
+Design hypotheses: answer first, optional calendar grid, clear distinctions among official and community entries, print/share after core task. Finnish and Swedish locale, local timezone and week-number conventions, accessible names and glyphs. Verify dataset licensing, official sources and change history before release. No claim about preferred palettes or fonts. Native user testing and visual inspection still needed.

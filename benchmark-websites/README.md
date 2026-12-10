@@ -1,5 +1,5 @@
 # Website research index
-Candidate queue: [candidates.tsv](candidates.tsv) (60 total, including observed cases).
+Candidate queue: [candidates.tsv](candidates.tsv) (65 total, including observed cases).
 
 ## Observed (E1; public content, not visual audits)
 - [X-Claude](x-claude.md) — saas-10
@@ -14,3 +14,14 @@ Candidate queue: [candidates.tsv](candidates.tsv) (60 total, including observed 
 
 ## Access limitations
 Desmos homepage returned no readable text on 2026-12-10; remains candidate. Tetra Pak featured module reported a loading error in extraction; not independently reproduced. No screenshot or computed style tests performed. See [case template](../templates/case.md).
+
+## Batch 04 (eight additional E1 cases)
+- [almanakka](almanakka.md)
+- [kalender-se](kalender-se.md)
+- [popdaily](popdaily.md)
+- [pinkoi](pinkoi.md)
+- [aman](aman.md)
+- [timeanddate](timeanddate.md)
+- [hallow](hallow.md)
+- [fresha](fresha.md)
+Access notes: HK01 extracted partly (candidate only); ELLE Taiwan inaccessible; www.hallow.com inaccessible but hallow.com accessible; remove.bg redirected to Canva, not counted as an independent observation. Local Chromium cannot resolve external hosts, so no third-party visual audits.

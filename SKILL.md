@@ -24,3 +24,6 @@ Before art direction read art-direction/brief.md and visual-storytelling/playboo
 
 ## Professional system routing (batch 03)
 Choose external resources through skills/routing-matrix.md and validate exact revisions before execution. Read brand-identity/system.md for identity; color-systems/semantic-tokens.md and typography/type-systems.md for foundations; motion-design/system.md for animated interfaces; data-visualization/guide.md for results/diagrams; design-engineering/handoff.md before implementation. Professional case studies are E2 documentation, not measured visual findings.
+
+## Localization and implementation (batch 04)
+Use relevant locale dossiers as hypotheses, not prescriptions. Run quality-assurance/audit.py where a browser is available, review screenshots and complete manual gates. Experiment fixtures are examples for testing, not universal production templates. Preserve core user task before promotional text. Report network blocks, failed checks and untested dimensions explicitly.

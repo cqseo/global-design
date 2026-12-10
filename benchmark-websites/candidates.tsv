@@ -18,7 +18,7 @@ tools-06	tools	https://www.ilovepdf.com/	candidate	E0
 tools-07	tools	https://www.photopea.com/	candidate	E0
 tools-08	tools	https://www.canva.com/	candidate	E0
 tools-09	tools	https://www.coolors.co/	candidate	E0
-tools-10	tools	https://www.timeanddate.com/	candidate	E0
+tools-10	tools	https://www.timeanddate.com/	observed	E1
 commerce-01	commerce	https://www.aesop.com/	candidate	E0
 commerce-02	commerce	https://www.apple.com/	candidate	E0
 commerce-03	commerce	https://www.ikea.com/	candidate	E0
@@ -37,16 +37,16 @@ culture-05	culture	https://www.theholidayspot.com/	candidate	E0
 culture-06	culture	https://www.headspace.com/	candidate	E0
 culture-07	culture	https://www.calm.com/	candidate	E0
 culture-08	culture	https://www.bible.com/	candidate	E0
-culture-09	culture	https://www.hallow.com/	candidate	E0
+culture-09	culture	https://hallow.com/	observed	E1
 culture-10	culture	https://www.duolingo.com/	candidate	E0
-wellness-01	wellness	https://www.aman.com/	candidate	E0
+wellness-01	wellness	https://www.aman.com/	observed	E1
 wellness-02	wellness	https://www.sixsenses.com/	candidate	E0
 wellness-03	wellness	https://www.mandarinoriental.com/	candidate	E0
 wellness-04	wellness	https://www.fourseasons.com/	candidate	E0
 wellness-05	wellness	https://www.massageenvy.com/	candidate	E0
 wellness-06	wellness	https://www.woodhousespas.com/	observed	E1
 wellness-07	wellness	https://www.spafinder.com/	candidate	E0
-wellness-08	wellness	https://www.fresha.com/	candidate	E0
+wellness-08	wellness	https://www.fresha.com/	observed	E1
 wellness-09	wellness	https://www.rituals.com/	candidate	E0
 wellness-10	wellness	https://www.bathandbodyworks.com/	candidate	E0
 b2b-and-editorial-01	b2b-and-editorial	https://www.pentagram.com/	candidate	E0
@@ -59,3 +59,8 @@ b2b-and-editorial-07	b2b-and-editorial	https://www.kone.com/	candidate	E0
 b2b-and-editorial-08	b2b-and-editorial	https://www.kinfolk.com/	candidate	E0
 b2b-and-editorial-09	b2b-and-editorial	https://www.itsnicethat.com/	candidate	E0
 b2b-and-editorial-10	b2b-and-editorial	https://www.braun.com/	candidate	E0
+locale-fi-01	locale	https://almanakka.helsinki.fi/	observed	E1
+locale-se-01	locale	https://kalender.se/	observed	E1
+locale-tw-01	locale	https://www.popdaily.com.tw/	observed	E1
+locale-tw-02	locale	https://www.pinkoi.com/	observed	E1
+locale-hk-01	locale	https://www.hk01.com/	candidate	E0
