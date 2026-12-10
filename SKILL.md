@@ -18,3 +18,6 @@ Identify user job, audience, language/locale, traffic source, device mix, primar
 For a URL, record public evidence; inspect layout, typography, color, visual assets, interaction, mobile, conversion and implementation clues. Separate observed, inferred, unknown. For collection tasks use research/protocol.md and update ROADMAP.md.
 ## Conflict resolution
 User constraints and truthful content > usability/accessibility > business task > project design tokens > chosen art direction > optional skill heuristics. Never impose a global look. Do not alter pricing, payments, auth, SEO indexability or booking links without scope.
+
+## Design knowledge routing (batch 02)
+Before art direction read art-direction/brief.md and visual-storytelling/playbook.md. Before component design read design-psychology/heuristics.md and typography/localization.md. Retrieve relevant case and pattern IDs from benchmark-websites/README.md and batch pattern catalogs. Treat E1 patterns as hypotheses, not visual findings or conversion evidence.

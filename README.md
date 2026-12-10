@@ -18,3 +18,11 @@
 不以 GitHub Star 代替质量；不以模板代替艺术指导；不假装已经验证案例；不抄袭品牌资产；不安装未审查脚本。先选方向，再生成页面，最后真实浏览器验收。每次研究都增加可执行规则，而不仅是网址。
 
 本仓库公开：不得提交客户私人信息、凭据、内部经营数据、未经授权的图片或第三方代码。第三方链接不代表本仓库拥有其版权。
+
+## Batch 02: design knowledge
+- [Observed case index](benchmark-websites/README.md)
+- [Design psychology](design-psychology/heuristics.md)
+- [Art direction](art-direction/brief.md)
+- [Typography and localization](typography/localization.md)
+- [Visual storytelling](visual-storytelling/playbook.md)
+- [Layout patterns](layout-patterns/observed-batch-01.md) · [Interaction patterns](interaction-patterns/observed-batch-01.md) · [Conversion patterns](conversion-patterns/observed-batch-01.md)
