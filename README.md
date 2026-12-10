@@ -26,3 +26,10 @@
 - [Typography and localization](typography/localization.md)
 - [Visual storytelling](visual-storytelling/playbook.md)
 - [Layout patterns](layout-patterns/observed-batch-01.md) · [Interaction patterns](interaction-patterns/observed-batch-01.md) · [Conversion patterns](conversion-patterns/observed-batch-01.md)
+
+
+## Batch 03: professional design systems
+- [Skill verification](skills/verification-2026-12-10.md) · [Task routing](skills/routing-matrix.md)
+- [Brand identity](brand-identity/system.md) · [Scenario](design-studies/scenario.md) · [Capacity](design-studies/capacity.md)
+- [Color](color-systems/semantic-tokens.md) · [Type](typography/type-systems.md) · [Motion](motion-design/system.md)
+- [Data visualization](data-visualization/guide.md) · [Design engineering](design-engineering/handoff.md)

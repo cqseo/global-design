@@ -26,5 +26,15 @@ The following are upstream references; not installed or executed. Hallmark and V
 | Phosphor | icons | expressive icon system | https://github.com/phosphor-icons/core |
 | Style Dictionary | tool | token translation | https://github.com/style-dictionary/style-dictionary |
 | Penpot | design tool | prototyping | https://github.com/penpot/penpot |
+| Scroll World | skill | 3D scroll narrative | https://github.com/oso95/scroll-world |
+| Frontend Slides | skill | HTML presentation design | https://github.com/zarazhangrui/frontend-slides |
+| Diagram Design | skill | editorial SVG/HTML diagrams | https://github.com/cathrynlavery/diagram-design |
+| Archify | skill | architecture and abstract concept diagrams | https://github.com/tt-a1i/archify |
+| AI Website Cloner | template | reference analysis; never copy protected assets | https://github.com/JCodesMore/ai-website-cloner-template |
+| Emil Kowalski Skills | skill collection | interaction and animation craft | https://github.com/emilkowalski/skills |
 ## Routing
 New landing: creative lead + marketing + guideline QA. Existing UI: audit first, preserve tokens; use refinement skill. Dashboard: design-system + accessible primitives. 3D: only if essential, include fallback. Motion: choose library only after defining interaction. Stitch requires configured access. Before installation follow research/protocol.md.
+
+
+## Verification
+See [metadata validation](verification-2026-12-10.md) for 15 repositories. These are not installed; revision, individual skill licenses and safety review remain required.

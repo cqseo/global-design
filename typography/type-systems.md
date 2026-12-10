@@ -1,0 +1,4 @@
+# Typography architecture
+Source: [IBM Carbon typography](https://carbondesignsystem.com/guidelines/typography/overview/) read 2026-12-10. It distinguishes compact task-oriented typography from expressive editorial typography and defines reusable type tokens.
+Apply this distinction to independent projects: marketing pages may use responsive display type, while forms and results require stable readable scales. Define role tokens: display, h1, h2, h3, body, small, label, mono, numeric; assign size, line-height, weight, tracking and fallback. Do not let decorative typography propagate into controls.
+Example starting points (not universal): body 1rem/1.6; label 0.875rem/1.4; display clamp(2rem, 5vw, 4.5rem) with language-dependent wrapping. Validate 200% zoom, text resizing, local glyphs, long labels and webfont failures. Follow localization.md and verify font-specific licenses. Do not ship downloaded fonts without permission.

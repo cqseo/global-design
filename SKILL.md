@@ -21,3 +21,6 @@ User constraints and truthful content > usability/accessibility > business task 
 
 ## Design knowledge routing (batch 02)
 Before art direction read art-direction/brief.md and visual-storytelling/playbook.md. Before component design read design-psychology/heuristics.md and typography/localization.md. Retrieve relevant case and pattern IDs from benchmark-websites/README.md and batch pattern catalogs. Treat E1 patterns as hypotheses, not visual findings or conversion evidence.
+
+## Professional system routing (batch 03)
+Choose external resources through skills/routing-matrix.md and validate exact revisions before execution. Read brand-identity/system.md for identity; color-systems/semantic-tokens.md and typography/type-systems.md for foundations; motion-design/system.md for animated interfaces; data-visualization/guide.md for results/diagrams; design-engineering/handoff.md before implementation. Professional case studies are E2 documentation, not measured visual findings.
