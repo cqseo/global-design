@@ -1,0 +1,20 @@
+# Global Design 全球设计研究库
+
+目标：持续积累可复用的设计知识、开源技能、真实网站案例、文化审美和质量标准，帮助 AI 交付具有独立品牌、当地适配和真实商业价值的网站。与 [global-human](https://github.com/cqseo/global-human) 互补：前者研究如何设计，后者研究人类需求。
+
+## 使用入口
+- [SKILL.md](SKILL.md)：总调度，适用于新建、改版、审查。
+- [AGENTS.md](AGENTS.md)：仓库维护与 AI 操作约束。
+- [skills/catalog.md](skills/catalog.md)：第三方 Skill、组件、工具，按职责选用。
+- [design-styles/catalog.md](design-styles/catalog.md)：30 种风格及适用边界。
+- [benchmark-websites/](benchmark-websites/)：候选站与证据化案例。
+- [cultural-aesthetics/guide.md](cultural-aesthetics/guide.md)：本地审美研究。
+- [industry-research/playbook.md](industry-research/playbook.md)：行业策略。
+- [quality-assurance/release-gate.md](quality-assurance/release-gate.md)：评分与发布门槛。
+- [research/protocol.md](research/protocol.md)：采集、去重、证据、授权。
+- [ROADMAP.md](ROADMAP.md)：目标与真实进度。
+
+## 原则
+不以 GitHub Star 代替质量；不以模板代替艺术指导；不假装已经验证案例；不抄袭品牌资产；不安装未审查脚本。先选方向，再生成页面，最后真实浏览器验收。每次研究都增加可执行规则，而不仅是网址。
+
+本仓库公开：不得提交客户私人信息、凭据、内部经营数据、未经授权的图片或第三方代码。第三方链接不代表本仓库拥有其版权。
