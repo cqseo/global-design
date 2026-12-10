@@ -7,3 +7,5 @@ Read SKILL.md before any design task. For research read research/protocol.md and
 - Update roadmap counts after each batch, deduplicate normalized URLs and keep stable case IDs.
 - Do not deploy or edit unrelated repositories from research tasks.
 - For every implementation, record chosen design direction, references, rejected alternatives, test evidence and unresolved issues.
+
+- Before writing UI, read quality-assurance/skill-use-evidence.md and record actual pinned skill guidance, referenced files, design decisions and real visual benchmark evidence. A registry lookup does not activate a skill. Do not repeat rejected designs with superficial recoloring. No new commercial-quality showcase when the visual evidence gate is blocked.

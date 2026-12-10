@@ -79,3 +79,7 @@
 ## Visual quality correction
 - [Visual admission standard](quality-assurance/visual-admission.md): distinguishes technical fixtures, design candidates and approved visual references.
 - Form & Motion is a technical fixture with rejected visual quality, not a design showcase. No existing experiment is currently classified as an approved visual reference.
+
+
+## Skill activation correction
+[Pinpointed upstream entrypoints](skills/pinned-design-sources.json) · [Mandatory actual-use evidence](quality-assurance/skill-use-evidence.md). Registry entries are discovery, not proof of execution. Rejected designs are anti-references, not examples to reproduce.

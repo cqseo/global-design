@@ -48,3 +48,7 @@ Select motion patterns from motion-design/pattern-library.md and component-libra
 
 ## Mandatory visual quality correction
 Read quality-assurance/visual-admission.md before design work. Do not count or reuse experiments as visual assets unless admitted by the separate visual gate. Form & Motion Lab 04 is rejected visually; it may be consulted only for isolated technical behavior. Prioritize actual visual benchmark acquisition and art direction rather than increasing pattern or experiment counts. If only E1 page text is available, report that visual study is blocked. No high-quality claim from functionality, contrast math or automated screenshot generation alone.
+
+
+## Source activation correction
+Mandatory pre-code step: follow quality-assurance/skill-use-evidence.md and skills/pinned-design-sources.json. The previous routing steps are not sufficient until actual upstream guidance has been read and applied. Do not claim skill runtime execution without evidence. Review the plan against generic defaults and previous rejected renders before any UI implementation. Prioritize actual reference material; if blocked, report it instead of generating another speculative showcase.

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hallmark",
+    "repository": "Nutlope/hallmark",
+    "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "path": "skills/hallmark/SKILL.md",
+    "license": "MIT",
+    "role": "new design lead; respect scope limitations; load references and reviewed checker",
+    "url": "https://github.com/Nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  },
+  {
+    "id": "frontend-design",
+    "repository": "anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/frontend-design/SKILL.md",
+    "license": "per-skill LICENSE.txt; verify before redistribution",
+    "role": "new or redesigned visual direction; plan then critique before code",
+    "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  },
+  {
+    "id": "taste",
+    "repository": "Leonxlnx/taste-skill",
+    "revision": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "path": "skills/taste-skill/SKILL.md",
+    "license": "MIT",
+    "role": "commercial design lead or scoped review; business-kind routing; inspect hooks before executing",
+    "url": "https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  },
+  {
+    "id": "impeccable",
+    "repository": "pbakaus/impeccable",
+    "revision": "c2ee059a29162cfa2c77369fc0e4e7c484ef5a57",
+    "path": ".agents/skills/impeccable/SKILL.md",
+    "license": "Apache-2.0",
+    "role": "rendered critique/refinement; launcher and referenced playbooks require review",
+    "url": "https://github.com/pbakaus/impeccable/blob/c2ee059a29162cfa2c77369fc0e4e7c484ef5a57/.agents/skills/impeccable/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  },
+  {
+    "id": "interface-review",
+    "repository": "jakubkrehel/skills",
+    "revision": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+    "path": "skills/interface-review/SKILL.md",
+    "license": "MIT",
+    "role": "explicit change review, not generic whole-site audit; respect invocation restrictions",
+    "url": "https://github.com/jakubkrehel/skills/blob/db4bc36c5ad3689c880b638a9d97aefee2ce25d4/skills/interface-review/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  },
+  {
+    "id": "learn-taste",
+    "repository": "emilkowalski/skills",
+    "revision": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+    "path": "skills/learn-taste/SKILL.md",
+    "license": "MIT",
+    "role": "explicit taste-learning workflow; do not invent user preference or write inferred rules without approval",
+    "url": "https://github.com/emilkowalski/skills/blob/5feb47473c2b4f0b160c7d82f5361e0669e6864f/skills/learn-taste/SKILL.md",
+    "retrieved": "2026-12-10",
+    "status": "entrypoint fetched and relevant sections inspected; no upstream runtime or bundled references executed"
+  }
+]

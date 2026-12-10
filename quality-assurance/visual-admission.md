@@ -13,3 +13,5 @@ Adopted 2026-12-10 after owner rejected the look of Form & Motion Lab 04. Do not
 6. Owner rejection is a visual failure, even when technical QA passes. Preserve tests and history, mark rejected, prevent use as visual reference; redesign only with an appropriate brief and repeat review. Do not claim a new design is approved before approval.
 ## Research priorities
 First acquire high-quality actual rendered reference pages, not more candidate lists or decorative experiments. Focus on art direction, typography, image quality and complete page storytelling; extract specific transferable decisions without copying proprietary expression. Track reference admissions separately from functional fixture counts. No approved reference is claimed as of this correction.
+
+Before visual admission, require the actual skill-use evidence record described in skill-use-evidence.md; no claim of quality from naming a skill or reciting its rules. Owner rejected both subsequent OFFSET prototypes; they remain outside the admitted reference library. Recoloring is not new art direction. No new visual reference is approved.

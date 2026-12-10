@@ -44,3 +44,7 @@ Added 16 verified upstream font license records, 30 authored pairing proposals, 
 
 ## Owner feedback correction (2026-12-10)
 Lab 04 visual quality rejected; retain as technical regression fixture only. Existing four experiments are implementation studies, not approved visual references. Approved visual references: 0. The 12/12 functional checks remain valid within their stated scope. Stop optimizing experiment counts; prioritize visual evidence, benchmark comparison, distinct art direction, high-quality imagery and independent visual approval. No new design or external site audit in this correction.
+
+
+## Source activation correction (2026-12-10)
+Owner rejected two subsequent OFFSET prototypes as still AI-looking. Retrieved six actual upstream entrypoint files at exact revisions; inspected relevant guidance and identified repeated generic defaults described by Anthropic Frontend Design. Updated agent pre-code instructions and visual gate to require real source use and actual visual benchmarks. No upstream scripts run, no new experiment or visual admission. Exact entrypoints pinned; full dependency and reference review remains pending.
