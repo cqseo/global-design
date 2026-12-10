@@ -51,3 +51,8 @@
 - [Font licensing](typography/font-licensing.md) · [Component states](component-library/state-matrix.md) · [Design critic](quality-assurance/design-critic.md) · [Photography](visual-assets/photography-brief.md)
 - [Updated Result Studio](experiments/result-studio/README.md) · [Repeatable tests](experiments/result-studio/test.py)
 - [Layout](layout-patterns/observed-batch-04.md) · [Interaction](interaction-patterns/observed-batch-04.md) · [Conversion](conversion-patterns/observed-batch-04.md)
+
+
+## Batch 07: art direction atlas
+- [30 style playbooks](design-styles/catalog.md) · [Selection matrix](design-styles/selection-matrix.md) · [Historical source notes](design-styles/source-notes.md)
+- [Adaptive component layout](design-engineering/adaptive-layout.md)

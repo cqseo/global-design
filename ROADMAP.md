@@ -2,8 +2,9 @@
 | Asset | Seeded | Target | Definition |
 |---|---:|---:|---|
 | Skill/tool references | 30 | 60 | registry entries, not installed |
-| Style summaries | 30 | 30 | initial taxonomy, not detailed profiles |
-| Website candidates | 108 | 1000 | distinct URLs in queue |
+| Style summaries | 30 | 30 | taxonomy |
+| Style playbooks | 30 | 30 | authored proposals; render and evidence validation pending |
+| Website candidates | 164 | 1000 | distinct URLs in queue |
 | Observed cases (E1) | 28 | 1000 | public page content, not visual audits |
 | Audited cases (E3) | 0 | 1000 | desktop/mobile and flow evidence required |
 | Locale research clusters | 14 | 30 | hypotheses, not validated dossiers |
@@ -27,3 +28,6 @@ Six E1 page records (five newly reviewed sites and one extra page); 38 unverifie
 
 ## Batch 06
 Five existing candidate pages researched E1; added five layout, four interaction, three conversion proposals. New font licensing, component states, critic and photography guides. Revised Result Studio preview order and added PNG; six viewport tests passed locally (SVG and 1200x1260 PNG). No third-party E3 audits; Google Fonts FAQ and Fontshare extraction insufficient.
+
+## Batch 07
+30 distinct style playbooks, selection matrix, historical source notes and adaptive component layout guidance. Added 56 deduplicated design-source candidates (164 queue URLs). Reviewed public search excerpts from museums, design systems and official web docs; no new E1 homepage cases, no new E3 audits or runtime experiments. Style playbooks are proposed implementation rules, not validated cultural or aesthetic outcomes.
