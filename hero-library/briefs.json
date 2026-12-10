@@ -1,0 +1,242 @@
+[
+  {
+    "id": "H001",
+    "name": "Tool at the top",
+    "category": "utility",
+    "composition": "Full-width labeled input, result immediately below",
+    "sequence": "Input → action → result → context",
+    "mobile": "Keep keyboard order; preserve input on failure",
+    "avoid": "Never hide tool behind promotion",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H002",
+    "name": "Answer-first masthead",
+    "category": "culture",
+    "composition": "Date or answer in large type with metadata alongside",
+    "sequence": "Answer → source → navigation → lookup",
+    "mobile": "Date rollover and long locale labels",
+    "avoid": "No invented daily values",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H003",
+    "name": "Two-way lookup",
+    "category": "utility",
+    "composition": "Two equally legible search modes sharing one result region",
+    "sequence": "Task choice → input → result",
+    "mobile": "Mobile modes stack; labels visible",
+    "avoid": "Do not use placeholder as label",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H004",
+    "name": "Documentary split",
+    "category": "premium",
+    "composition": "Actual service image beside service title and action",
+    "sequence": "Title → key facts → book → photo",
+    "mobile": "Use image crop and truthful alt",
+    "avoid": "No AI-generated image masquerading as real store",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H005",
+    "name": "Environment panorama",
+    "category": "premium",
+    "composition": "Wide room photo with text on separate plain panel",
+    "sequence": "Service promise → real photo → action",
+    "mobile": "Mobile image follows readable text",
+    "avoid": "No text over busy image without measured contrast",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H006",
+    "name": "Service menu first",
+    "category": "premium",
+    "composition": "Compact category heading and real service/duration list",
+    "sequence": "Menu → select → reserve",
+    "mobile": "Accessible links and terms",
+    "avoid": "No invented prices or availability",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H007",
+    "name": "Location first",
+    "category": "premium",
+    "composition": "Real address and hours with image or verified map entry",
+    "sequence": "Place → hours → contact → details",
+    "mobile": "Tap targets and phone links",
+    "avoid": "Do not fabricate map or hours",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H008",
+    "name": "Product workflow",
+    "category": "technical",
+    "composition": "One actual task sequence in a realistic workspace",
+    "sequence": "Value → workflow → try/demo",
+    "mobile": "Use readable mobile crop and text equivalent",
+    "avoid": "No fake data presented as real",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H009",
+    "name": "Code and result",
+    "category": "technical",
+    "composition": "Labeled example and corresponding output",
+    "sequence": "Use case → code → result → docs",
+    "mobile": "Code wraps or scrolls within block",
+    "avoid": "No arbitrary decorative terminal",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H010",
+    "name": "Compatibility gate",
+    "category": "technical",
+    "composition": "Platform requirements beside primary install",
+    "sequence": "Value → requirements → download",
+    "mobile": "Fallback link, clear device labels",
+    "avoid": "No silent platform redirect",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H011",
+    "name": "Product specimen",
+    "category": "b2b",
+    "composition": "Material photo and concise technical specification",
+    "sequence": "Application → material → spec → quote",
+    "mobile": "Keep units and spec link visible",
+    "avoid": "No unverifiable certifications",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H012",
+    "name": "Industry pathways",
+    "category": "b2b",
+    "composition": "Two browse axes above shared catalogue",
+    "sequence": "Industry → product families → details",
+    "mobile": "Filters stack; preserve canonical IDs",
+    "avoid": "Avoid duplicate records",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H013",
+    "name": "Case-led portfolio",
+    "category": "b2b",
+    "composition": "Single relevant project evidence as focal point",
+    "sequence": "Problem → work → result → inquiry",
+    "mobile": "Caption media and role",
+    "avoid": "Do not imply unsupported results",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H014",
+    "name": "Interactive artifact",
+    "category": "social",
+    "composition": "Real calendar/card with simple creation start",
+    "sequence": "Artifact → create → preview → share",
+    "mobile": "Make sample vs editable clear",
+    "avoid": "No forced public sharing",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H015",
+    "name": "Personal collection",
+    "category": "social",
+    "composition": "Small example collection and one save action",
+    "sequence": "Example → personal value → save",
+    "mobile": "Visibility before publishing",
+    "avoid": "No fake social proof",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H016",
+    "name": "Occasion route",
+    "category": "social",
+    "composition": "Seasonal occasion selector with actual items",
+    "sequence": "Occasion → choices → customize",
+    "mobile": "Date and locale support",
+    "avoid": "No manufactured urgency",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H017",
+    "name": "Assessment start",
+    "category": "data",
+    "composition": "Scope and response example with start action",
+    "sequence": "Scope → expected effort → start",
+    "mobile": "Keyboard radio group; resume if promised",
+    "avoid": "No diagnostic claims",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H018",
+    "name": "Result-led report",
+    "category": "data",
+    "composition": "One real result metric with explanation and context",
+    "sequence": "Answer → interpretation → method",
+    "mobile": "Text equivalent, valid scale",
+    "avoid": "No invented data",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H019",
+    "name": "Narrative chart",
+    "category": "data",
+    "composition": "Chart plus annotated short reading guide",
+    "sequence": "Question → chart → annotation → method",
+    "mobile": "Color-independent encoding",
+    "avoid": "Do not distort scale",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H020",
+    "name": "Chapter sequence",
+    "category": "editorial",
+    "composition": "Editorial headline and chapter navigation",
+    "sequence": "Thesis → chapter links → story",
+    "mobile": "Sticky elements must not cover focus",
+    "avoid": "No scroll hijack",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H021",
+    "name": "Typographic statement",
+    "category": "editorial",
+    "composition": "Oversize title with controlled line breaks",
+    "sequence": "Thesis → one action → evidence",
+    "mobile": "Test 320px and 200% zoom",
+    "avoid": "No decorative unreadable text",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H022",
+    "name": "Gallery introduction",
+    "category": "editorial",
+    "composition": "Selected work with understated index",
+    "sequence": "Identity → project → details",
+    "mobile": "Keyboard and captions",
+    "avoid": "No drag-only navigation",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H023",
+    "name": "Lesson preview",
+    "category": "education",
+    "composition": "One meaningful lesson sample or exercise",
+    "sequence": "Goal → sample → curriculum",
+    "mobile": "Feedback and labels",
+    "avoid": "No guaranteed outcomes",
+    "status": "authored brief, not rendered template"
+  },
+  {
+    "id": "H024",
+    "name": "Practice-first",
+    "category": "education",
+    "composition": "One low-stakes exercise with immediate feedback",
+    "sequence": "Prompt → try → explanation",
+    "mobile": "Error recovery, readable instructions",
+    "avoid": "No forced signup before promised sample",
+    "status": "authored brief, not rendered template"
+  }
+]

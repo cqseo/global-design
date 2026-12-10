@@ -1,0 +1,130 @@
+[
+  {
+    "family": "Literata",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/literata",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/literata/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Fraunces",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Newsreader",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/newsreader",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/newsreader/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Source Serif 4",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/sourceserif4",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Inter",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Manrope",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/manrope",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Work Sans",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/worksans",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Source Sans 3",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/sourcesans3",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Playfair Display",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/playfairdisplay",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Lora",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lora",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsans",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "IBM Plex Mono",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Noto Sans JP",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosansjp",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Noto Serif TC",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notoseriftc",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoseriftc/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  },
+  {
+    "family": "Noto Sans TC",
+    "license": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosanstc",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanstc/OFL.txt",
+    "checked": "2026-12-10",
+    "scope": "upstream license file verified; exact binary/revision not pinned; script coverage and actual rendering not tested"
+  }
+]

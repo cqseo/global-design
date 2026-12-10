@@ -1,0 +1,812 @@
+[
+  {
+    "id": "P001",
+    "name": "Archive paper",
+    "category": "editorial",
+    "tokens": {
+      "canvas": "#F8F6F0",
+      "surface": "#FFFFFF",
+      "text": "#222421",
+      "muted": "#535B54",
+      "action": "#244D40",
+      "onAction": "#FFFFFF",
+      "focus": "#222421"
+    },
+    "ratios": {
+      "textCanvas": 14.476234469898355,
+      "textSurface": 15.644464190275443,
+      "mutedCanvas": 6.494054440297999,
+      "mutedSurface": 7.018123556384663,
+      "buttonText": 9.499693784327947,
+      "buttonCanvas": 8.79031668592711,
+      "buttonSurface": 9.499693784327947,
+      "focusCanvas": 14.476234469898355,
+      "focusSurface": 15.644464190275443
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P002",
+    "name": "Ink and parchment",
+    "category": "editorial",
+    "tokens": {
+      "canvas": "#F2EBDE",
+      "surface": "#FBF8F0",
+      "text": "#28251F",
+      "muted": "#5C5146",
+      "action": "#713A2C",
+      "onAction": "#FFFFFF",
+      "focus": "#28251F"
+    },
+    "ratios": {
+      "textCanvas": 12.886003488200915,
+      "textSurface": 14.394398218154926,
+      "mutedCanvas": 6.511207520100025,
+      "mutedSurface": 7.273388837057516,
+      "buttonText": 8.960059891073888,
+      "buttonCanvas": 7.557838986923063,
+      "buttonSurface": 8.442535666398149,
+      "focusCanvas": 12.886003488200915,
+      "focusSurface": 14.394398218154926
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P003",
+    "name": "Gallery stone",
+    "category": "editorial",
+    "tokens": {
+      "canvas": "#F4F2F0",
+      "surface": "#FFFFFF",
+      "text": "#292622",
+      "muted": "#5E5551",
+      "action": "#433C6C",
+      "onAction": "#FFFFFF",
+      "focus": "#292622"
+    },
+    "ratios": {
+      "textCanvas": 13.48440960087616,
+      "textSurface": 15.057786440033437,
+      "mutedCanvas": 6.49783454523968,
+      "mutedSurface": 7.256009554807164,
+      "buttonText": 9.992654239462102,
+      "buttonCanvas": 8.948529274302778,
+      "buttonSurface": 9.992654239462102,
+      "focusCanvas": 13.48440960087616,
+      "focusSurface": 15.057786440033437
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P004",
+    "name": "Printed olive",
+    "category": "editorial",
+    "tokens": {
+      "canvas": "#F5F3DF",
+      "surface": "#FFFEF8",
+      "text": "#292B1F",
+      "muted": "#505646",
+      "action": "#425326",
+      "onAction": "#FFFFFF",
+      "focus": "#292B1F"
+    },
+    "ratios": {
+      "textCanvas": 12.858330039378146,
+      "textSurface": 14.239450976801507,
+      "mutedCanvas": 6.798500035888798,
+      "mutedSurface": 7.528731000087443,
+      "buttonText": 8.410291257519939,
+      "buttonCanvas": 7.516507549938472,
+      "buttonSurface": 8.323860131628999,
+      "focusCanvas": 12.858330039378146,
+      "focusSurface": 14.239450976801507
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P005",
+    "name": "Cedar spa",
+    "category": "premium",
+    "tokens": {
+      "canvas": "#F5EFE8",
+      "surface": "#FFFCF8",
+      "text": "#302720",
+      "muted": "#65574B",
+      "action": "#75442D",
+      "onAction": "#FFFFFF",
+      "focus": "#302720"
+    },
+    "ratios": {
+      "textCanvas": 12.802826575161651,
+      "textSurface": 14.290422142190165,
+      "mutedCanvas": 6.094435061931346,
+      "mutedSurface": 6.8025642026682025,
+      "buttonText": 8.01183388264993,
+      "buttonCanvas": 7.017731375021293,
+      "buttonSurface": 7.833140849076968,
+      "focusCanvas": 12.802826575161651,
+      "focusSurface": 14.290422142190165
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P006",
+    "name": "Mineral retreat",
+    "category": "premium",
+    "tokens": {
+      "canvas": "#E9EFEB",
+      "surface": "#F7FAF8",
+      "text": "#25322B",
+      "muted": "#485D51",
+      "action": "#285D4A",
+      "onAction": "#FFFFFF",
+      "focus": "#25322B"
+    },
+    "ratios": {
+      "textCanvas": 11.473502682017223,
+      "textSurface": 12.730727883474154,
+      "mutedCanvas": 6.08457819855842,
+      "mutedSurface": 6.751304416651579,
+      "buttonText": 7.622930590275169,
+      "buttonCanvas": 6.5379189890639,
+      "buttonSurface": 7.254320662200548,
+      "focusCanvas": 11.473502682017223,
+      "focusSurface": 12.730727883474154
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P007",
+    "name": "Velvet night",
+    "category": "premium",
+    "tokens": {
+      "canvas": "#201C25",
+      "surface": "#302936",
+      "text": "#F8F1E7",
+      "muted": "#D0C2CE",
+      "action": "#E2B58B",
+      "onAction": "#121212",
+      "focus": "#F8F1E7"
+    },
+    "ratios": {
+      "textCanvas": 14.931311221346244,
+      "textSurface": 12.517260592422337,
+      "mutedCanvas": 9.798784507104916,
+      "mutedSurface": 8.214545751954672,
+      "buttonText": 10.005663839584997,
+      "buttonCanvas": 8.94262283349183,
+      "buttonSurface": 7.496805787996357,
+      "focusCanvas": 14.931311221346244,
+      "focusSurface": 12.517260592422337
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P008",
+    "name": "Porcelain blue",
+    "category": "premium",
+    "tokens": {
+      "canvas": "#F1F5F6",
+      "surface": "#FFFFFF",
+      "text": "#202E3A",
+      "muted": "#4C6170",
+      "action": "#264C73",
+      "onAction": "#FFFFFF",
+      "focus": "#202E3A"
+    },
+    "ratios": {
+      "textCanvas": 12.642399733294004,
+      "textSurface": 13.876857379011142,
+      "mutedCanvas": 5.884654201727425,
+      "mutedSurface": 6.459256850352201,
+      "buttonText": 8.884183372584303,
+      "buttonCanvas": 8.09386408121307,
+      "buttonSurface": 8.884183372584303,
+      "focusCanvas": 12.642399733294004,
+      "focusSurface": 13.876857379011142
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P009",
+    "name": "Winter lake",
+    "category": "culture",
+    "tokens": {
+      "canvas": "#F2F6F8",
+      "surface": "#FFFFFF",
+      "text": "#1D3440",
+      "muted": "#4F626A",
+      "action": "#1E5870",
+      "onAction": "#FFFFFF",
+      "focus": "#1D3440"
+    },
+    "ratios": {
+      "textCanvas": 11.940373642467787,
+      "textSurface": 12.983224463028336,
+      "mutedCanvas": 5.874479726845519,
+      "mutedSurface": 6.38754625113906,
+      "buttonText": 7.821043543110662,
+      "buttonCanvas": 7.192834295107696,
+      "buttonSurface": 7.821043543110662,
+      "focusCanvas": 11.940373642467787,
+      "focusSurface": 12.983224463028336
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P010",
+    "name": "Moss calendar",
+    "category": "culture",
+    "tokens": {
+      "canvas": "#F1F3E7",
+      "surface": "#FFFFFF",
+      "text": "#29392C",
+      "muted": "#4E6050",
+      "action": "#396044",
+      "onAction": "#FFFFFF",
+      "focus": "#29392C"
+    },
+    "ratios": {
+      "textCanvas": 10.906375805940145,
+      "textSurface": 12.238445764949937,
+      "mutedCanvas": 6.011802095376305,
+      "mutedSurface": 6.746064430844452,
+      "buttonText": 7.165790377366093,
+      "buttonCanvas": 6.385843783037262,
+      "buttonSurface": 7.165790377366093,
+      "focusCanvas": 10.906375805940145,
+      "focusSurface": 12.238445764949937
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P011",
+    "name": "Berry festival",
+    "category": "culture",
+    "tokens": {
+      "canvas": "#FFF5F2",
+      "surface": "#FFFFFF",
+      "text": "#3A2430",
+      "muted": "#6D4C59",
+      "action": "#923B56",
+      "onAction": "#FFFFFF",
+      "focus": "#3A2430"
+    },
+    "ratios": {
+      "textCanvas": 13.285381993026661,
+      "textSurface": 14.237879814678788,
+      "mutedCanvas": 6.928301776397797,
+      "mutedSurface": 7.425027602815984,
+      "buttonText": 7.041872280355094,
+      "buttonCanvas": 6.570779105339272,
+      "buttonSurface": 7.041872280355094,
+      "focusCanvas": 13.285381993026661,
+      "focusSurface": 14.237879814678788
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P012",
+    "name": "Sunlit folklore",
+    "category": "culture",
+    "tokens": {
+      "canvas": "#FFF7DE",
+      "surface": "#FFFCF4",
+      "text": "#392F20",
+      "muted": "#65523B",
+      "action": "#8C421A",
+      "onAction": "#FFFFFF",
+      "focus": "#392F20"
+    },
+    "ratios": {
+      "textCanvas": 12.245953421568242,
+      "textSurface": 12.790091317386475,
+      "mutedCanvas": 6.945886004572879,
+      "mutedSurface": 7.254520184780106,
+      "buttonText": 7.218251200899883,
+      "buttonCanvas": 6.740846731229712,
+      "buttonSurface": 7.04037017624824,
+      "focusCanvas": 12.245953421568242,
+      "focusSurface": 12.790091317386475
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P013",
+    "name": "Apricot note",
+    "category": "social",
+    "tokens": {
+      "canvas": "#FFF1E7",
+      "surface": "#FFF9F4",
+      "text": "#3A2822",
+      "muted": "#694E44",
+      "action": "#943D32",
+      "onAction": "#FFFFFF",
+      "focus": "#3A2822"
+    },
+    "ratios": {
+      "textCanvas": 12.603867941550421,
+      "textSurface": 13.347686624708007,
+      "mutedCanvas": 6.845297952867674,
+      "mutedSurface": 7.249273980919981,
+      "buttonText": 7.064201359506531,
+      "buttonCanvas": 6.387391368095302,
+      "buttonSurface": 6.764343987581756,
+      "focusCanvas": 12.603867941550421,
+      "focusSurface": 13.347686624708007
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P014",
+    "name": "Lilac letter",
+    "category": "social",
+    "tokens": {
+      "canvas": "#F4F0FA",
+      "surface": "#FFFFFF",
+      "text": "#2F253F",
+      "muted": "#615171",
+      "action": "#63418A",
+      "onAction": "#FFFFFF",
+      "focus": "#2F253F"
+    },
+    "ratios": {
+      "textCanvas": 12.826084338677504,
+      "textSurface": 14.410497924513724,
+      "mutedCanvas": 6.392953891927944,
+      "mutedSurface": 7.182679168367189,
+      "buttonText": 7.913646030717241,
+      "buttonCanvas": 7.043551995781916,
+      "buttonSurface": 7.913646030717241,
+      "focusCanvas": 12.826084338677504,
+      "focusSurface": 14.410497924513724
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P015",
+    "name": "Playful cobalt",
+    "category": "social",
+    "tokens": {
+      "canvas": "#F1F5FF",
+      "surface": "#FFFFFF",
+      "text": "#192F59",
+      "muted": "#475B80",
+      "action": "#234FB7",
+      "onAction": "#FFFFFF",
+      "focus": "#192F59"
+    },
+    "ratios": {
+      "textCanvas": 12.087165334902608,
+      "textSurface": 13.189343812290465,
+      "mutedCanvas": 6.256427594497742,
+      "mutedSurface": 6.826925279350207,
+      "buttonText": 7.307811541575028,
+      "buttonCanvas": 6.697128196553345,
+      "buttonSurface": 7.307811541575028,
+      "focusCanvas": 12.087165334902608,
+      "focusSurface": 13.189343812290465
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P016",
+    "name": "Peach ink",
+    "category": "social",
+    "tokens": {
+      "canvas": "#FDECE7",
+      "surface": "#FFF8F2",
+      "text": "#322522",
+      "muted": "#624B44",
+      "action": "#773D63",
+      "onAction": "#FFFFFF",
+      "focus": "#322522"
+    },
+    "ratios": {
+      "textCanvas": 12.877116662846465,
+      "textSurface": 14.024065402930017,
+      "mutedCanvas": 7.024514222915787,
+      "mutedSurface": 7.650178954285186,
+      "buttonText": 7.978554932652367,
+      "buttonCanvas": 6.9636123658725495,
+      "buttonSurface": 7.583852644700797,
+      "focusCanvas": 12.877116662846465,
+      "focusSurface": 14.024065402930017
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P017",
+    "name": "Clinical slate",
+    "category": "technical",
+    "tokens": {
+      "canvas": "#F1F4F7",
+      "surface": "#FFFFFF",
+      "text": "#202B37",
+      "muted": "#526272",
+      "action": "#214D85",
+      "onAction": "#FFFFFF",
+      "focus": "#202B37"
+    },
+    "ratios": {
+      "textCanvas": 13.010790753710046,
+      "textSurface": 14.362577425387142,
+      "mutedCanvas": 5.680657216791004,
+      "mutedSurface": 6.270862443927925,
+      "buttonText": 8.519585931015317,
+      "buttonCanvas": 7.717733842169656,
+      "buttonSurface": 8.519585931015317,
+      "focusCanvas": 13.010790753710046,
+      "focusSurface": 14.362577425387142
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P018",
+    "name": "Terminal dusk",
+    "category": "technical",
+    "tokens": {
+      "canvas": "#101A1C",
+      "surface": "#1B2A2D",
+      "text": "#E7F4EF",
+      "muted": "#B5C7C2",
+      "action": "#79D8AE",
+      "onAction": "#121212",
+      "focus": "#E7F4EF"
+    },
+    "ratios": {
+      "textCanvas": 15.66249801009845,
+      "textSurface": 13.127579767484198,
+      "mutedCanvas": 10.04007605311347,
+      "mutedSurface": 8.415126321093563,
+      "buttonText": 10.924879358821125,
+      "buttonCanvas": 10.321061495229173,
+      "buttonSurface": 8.650635293065813,
+      "focusCanvas": 15.66249801009845,
+      "focusSurface": 13.127579767484198
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P019",
+    "name": "Graphite electric",
+    "category": "technical",
+    "tokens": {
+      "canvas": "#171A23",
+      "surface": "#262B38",
+      "text": "#F2F4FF",
+      "muted": "#BBC2D4",
+      "action": "#A6BAFF",
+      "onAction": "#121212",
+      "focus": "#F2F4FF"
+    },
+    "ratios": {
+      "textCanvas": 15.85466915417463,
+      "textSurface": 12.901567662491868,
+      "mutedCanvas": 9.748252879529112,
+      "mutedSurface": 7.93253664856265,
+      "buttonText": 9.892231326486685,
+      "buttonCanvas": 9.176114041418183,
+      "buttonSurface": 7.466964780714241,
+      "focusCanvas": 15.85466915417463,
+      "focusSurface": 12.901567662491868
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P020",
+    "name": "Copper circuit",
+    "category": "technical",
+    "tokens": {
+      "canvas": "#1E2221",
+      "surface": "#2C3330",
+      "text": "#F2F1E9",
+      "muted": "#C3C9BF",
+      "action": "#F3BB81",
+      "onAction": "#121212",
+      "focus": "#F2F1E9"
+    },
+    "ratios": {
+      "textCanvas": 14.191843743870166,
+      "textSurface": 11.417573586367086,
+      "mutedCanvas": 9.515792316213737,
+      "mutedSurface": 7.655612685975666,
+      "buttonText": 10.915537420125407,
+      "buttonCanvas": 9.36928653577444,
+      "buttonSurface": 7.537746356611922,
+      "focusCanvas": 14.191843743870166,
+      "focusSurface": 11.417573586367086
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P021",
+    "name": "Industrial steel",
+    "category": "b2b",
+    "tokens": {
+      "canvas": "#F2F5F6",
+      "surface": "#FFFFFF",
+      "text": "#20303B",
+      "muted": "#53646C",
+      "action": "#285268",
+      "onAction": "#FFFFFF",
+      "focus": "#20303B"
+    },
+    "ratios": {
+      "textCanvas": 12.387101690723979,
+      "textSurface": 13.571593953162015,
+      "mutedCanvas": 5.625474714318972,
+      "mutedSurface": 6.163399681596946,
+      "buttonText": 8.409971487382185,
+      "buttonCanvas": 7.675971767930824,
+      "buttonSurface": 8.409971487382185,
+      "focusCanvas": 12.387101690723979,
+      "focusSurface": 13.571593953162015
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P022",
+    "name": "Safety rust",
+    "category": "b2b",
+    "tokens": {
+      "canvas": "#F6F1E9",
+      "surface": "#FFFFFF",
+      "text": "#282A26",
+      "muted": "#5A5A51",
+      "action": "#923B25",
+      "onAction": "#FFFFFF",
+      "focus": "#282A26"
+    },
+    "ratios": {
+      "textCanvas": 12.886270522097385,
+      "textSurface": 14.488782845237603,
+      "mutedCanvas": 6.192718048284579,
+      "mutedSurface": 6.962832797085743,
+      "buttonText": 7.30562187985802,
+      "buttonCanvas": 6.497593405987736,
+      "buttonSurface": 7.30562187985802,
+      "focusCanvas": 12.886270522097385,
+      "focusSurface": 14.488782845237603
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P023",
+    "name": "Deep maritime",
+    "category": "b2b",
+    "tokens": {
+      "canvas": "#11232E",
+      "surface": "#1D3544",
+      "text": "#EAF2F7",
+      "muted": "#B5C8D1",
+      "action": "#85CBE3",
+      "onAction": "#121212",
+      "focus": "#EAF2F7"
+    },
+    "ratios": {
+      "textCanvas": 14.222937064442245,
+      "textSurface": 11.272298740760025,
+      "mutedCanvas": 9.317457023855464,
+      "mutedSurface": 7.384491585754643,
+      "buttonText": 10.391736174041997,
+      "buttonCanvas": 8.93526872484499,
+      "buttonSurface": 7.0815906685847665,
+      "focusCanvas": 14.222937064442245,
+      "focusSurface": 11.272298740760025
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P024",
+    "name": "Forest materials",
+    "category": "b2b",
+    "tokens": {
+      "canvas": "#EEF3EC",
+      "surface": "#FFFFFF",
+      "text": "#203329",
+      "muted": "#4A6051",
+      "action": "#345E3B",
+      "onAction": "#FFFFFF",
+      "focus": "#203329"
+    },
+    "ratios": {
+      "textCanvas": 11.912769232484184,
+      "textSurface": 13.40170420231217,
+      "mutedCanvas": 6.054518599839415,
+      "mutedSurface": 6.811251504913495,
+      "buttonText": 7.472650928728615,
+      "buttonCanvas": 6.6424362696718955,
+      "buttonSurface": 7.472650928728615,
+      "focusCanvas": 11.912769232484184,
+      "focusSurface": 13.40170420231217
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P025",
+    "name": "Report jade",
+    "category": "data",
+    "tokens": {
+      "canvas": "#F0F5F2",
+      "surface": "#FFFFFF",
+      "text": "#20332D",
+      "muted": "#4D625A",
+      "action": "#28644F",
+      "onAction": "#FFFFFF",
+      "focus": "#20332D"
+    },
+    "ratios": {
+      "textCanvas": 12.110704047773135,
+      "textSurface": 13.351660047267442,
+      "mutedCanvas": 5.933519583323182,
+      "mutedSurface": 6.541513692996417,
+      "buttonText": 6.939867321604222,
+      "buttonCanvas": 6.2948486529180165,
+      "buttonSurface": 6.939867321604222,
+      "focusCanvas": 12.110704047773135,
+      "focusSurface": 13.351660047267442
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P026",
+    "name": "Report iris",
+    "category": "data",
+    "tokens": {
+      "canvas": "#F5F2FA",
+      "surface": "#FFFFFF",
+      "text": "#2E2741",
+      "muted": "#625572",
+      "action": "#62428A",
+      "onAction": "#FFFFFF",
+      "focus": "#2E2741"
+    },
+    "ratios": {
+      "textCanvas": 12.789968401337402,
+      "textSurface": 14.163285578062784,
+      "mutedCanvas": 6.193840322873184,
+      "mutedSurface": 6.858901176690975,
+      "buttonText": 7.878105279374472,
+      "buttonCanvas": 7.114219157006551,
+      "buttonSurface": 7.878105279374472,
+      "focusCanvas": 12.789968401337402,
+      "focusSurface": 14.163285578062784
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P027",
+    "name": "Public clarity",
+    "category": "utility",
+    "tokens": {
+      "canvas": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "text": "#172B3D",
+      "muted": "#43586D",
+      "action": "#145385",
+      "onAction": "#FFFFFF",
+      "focus": "#172B3D"
+    },
+    "ratios": {
+      "textCanvas": 13.848246803557387,
+      "textSurface": 14.489085561269055,
+      "mutedCanvas": 7.029270340991066,
+      "mutedSurface": 7.35455547901901,
+      "buttonText": 8.05913676749979,
+      "buttonCanvas": 7.702688655403706,
+      "buttonSurface": 8.05913676749979,
+      "focusCanvas": 13.848246803557387,
+      "focusSurface": 14.489085561269055
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P028",
+    "name": "Plain high contrast",
+    "category": "utility",
+    "tokens": {
+      "canvas": "#FFFFFF",
+      "surface": "#F4F4F4",
+      "text": "#151515",
+      "muted": "#444444",
+      "action": "#212121",
+      "onAction": "#FFFFFF",
+      "focus": "#151515"
+    },
+    "ratios": {
+      "textCanvas": 18.26117697443392,
+      "textSurface": 16.603082529693054,
+      "mutedCanvas": 9.739769120526205,
+      "mutedSurface": 8.855408978000192,
+      "buttonText": 16.102191704447957,
+      "buttonCanvas": 16.102191704447957,
+      "buttonSurface": 14.640130707466394,
+      "focusCanvas": 18.26117697443392,
+      "focusSurface": 16.603082529693054
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P029",
+    "name": "Learning lemon",
+    "category": "education",
+    "tokens": {
+      "canvas": "#FFF9E6",
+      "surface": "#FFFFFF",
+      "text": "#282A20",
+      "muted": "#575A45",
+      "action": "#465F31",
+      "onAction": "#FFFFFF",
+      "focus": "#282A20"
+    },
+    "ratios": {
+      "textCanvas": 13.828869584139916,
+      "textSurface": 14.560421982709094,
+      "mutedCanvas": 6.75263656257499,
+      "mutedSurface": 7.109853574707577,
+      "buttonText": 7.138845736653028,
+      "buttonCanvas": 6.7801720850332,
+      "buttonSurface": 7.138845736653028,
+      "focusCanvas": 13.828869584139916,
+      "focusSurface": 14.560421982709094
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  },
+  {
+    "id": "P030",
+    "name": "Learning terracotta",
+    "category": "education",
+    "tokens": {
+      "canvas": "#FAF0E8",
+      "surface": "#FFFFFF",
+      "text": "#352923",
+      "muted": "#66534C",
+      "action": "#8A3F2E",
+      "onAction": "#FFFFFF",
+      "focus": "#352923"
+    },
+    "ratios": {
+      "textCanvas": 12.522641289187021,
+      "textSurface": 14.067317841076889,
+      "mutedCanvas": 6.431552029799085,
+      "mutedSurface": 7.2248884660402695,
+      "buttonText": 7.41758849251575,
+      "buttonCanvas": 6.603092428276679,
+      "buttonSurface": 7.41758849251575,
+      "focusCanvas": 12.522641289187021,
+      "focusSurface": 14.067317841076889
+    },
+    "pass": true,
+    "status": "authored palette; flat opaque pairs only"
+  }
+]

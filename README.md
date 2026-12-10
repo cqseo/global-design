@@ -62,3 +62,9 @@
 - [50 industry profiles](industry-research/playbook.md) · [TSV index](industry-research/profiles.tsv)
 - [30 locale entries](cultural-aesthetics/locale-index.tsv) · [Japan retail](cultural-aesthetics/japan-retail.md) · [Service localization](cultural-aesthetics/service-localization.md)
 - [Layout](layout-patterns/observed-batch-05.md) · [Interaction](interaction-patterns/observed-batch-05.md) · [Conversion](conversion-patterns/observed-batch-05.md)
+
+
+## Batch 09: visual asset atlas
+- [Font pairing atlas](typography/pairings.md) · [License records](typography/font-sources.json)
+- [30 palettes](color-systems/palettes.md) · [Contrast checker](quality-assurance/check-palettes.py)
+- [24 hero briefs](hero-library/briefs.md) · [Offline visual atlas](experiments/visual-atlas/README.md)

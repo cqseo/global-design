@@ -35,3 +35,6 @@ Five existing candidate pages researched E1; added five layout, four interaction
 
 ## Batch 08
 Ten E1 records (including one degraded-state page), 8 new queue URLs; 50 preliminary industry profiles and 30 locale-specific validation entries, two additional localization notes, seven layout/six interaction/five conversion proposals. GOV.UK service-design and W3C internationalization documentation reviewed. No external E3 audits, no native-user tests, no new runtime experiments. StyleSeat/Drybar booking/Duolingo extraction blocked or iframe-only.
+
+## Batch 09
+Added 16 verified upstream font license records, 30 authored pairing proposals, 30 authored palettes (270 designated opaque contrast pairs passed by calculation; lowest text 5.625:1, lowest tested UI 6.295:1), and 24 hero implementation briefs expanding the earlier 10 directions. Added offline visual-atlas comparison experiment and a repeatable palette checker. No font binaries, browser rendering tests, new E1 or E3 case studies. Third local experiment is authored but not yet browser-tested.

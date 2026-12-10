@@ -39,3 +39,6 @@ Read design-styles/selection-matrix.md and the chosen profile under design-style
 
 ## Batch 08: industry and locale routing
 Select the most specific relevant industry profile from industry-research/profiles.tsv and its group playbook; treat the suggested page sequence as a hypothesis. Use cultural-aesthetics/locale-index.tsv to identify local validation tasks, not aesthetic stereotypes. Read the relevant case evidence and verify service, business claims, terms, route and language behavior before release. If service is degraded, show accurate unavailable states, preserve useful information and avoid false active actions.
+
+## Batch 09: select visual assets
+Use typography/pairings.json, color-systems/palettes.json and hero-library/briefs.json as starting candidates. Choose by actual task and art direction, not random combinations. Verify font files/revision/license, native glyph coverage, actual layout and interaction contrast. Palette math covers designated opaque pairs only; use quality-assurance/check-palettes.py and manual browser checks. Compare two concepts in the offline visual atlas if useful; its font fallback and hero text briefs are not production proofs.
