@@ -45,3 +45,6 @@ Use typography/pairings.json, color-systems/palettes.json and hero-library/brief
 
 ## Batch 10: motion and component engineering
 Select motion patterns from motion-design/pattern-library.md and component-library/implementation-briefs.md. Default static where motion has no task value, prefer native semantic controls, preserve explicit user motion preference and visible feedback. Use local Form & Motion only as a starting point, not a global look. Run real browser tests and manual accessibility checks; validate Atlas data using sync.py --check after changing the canonical JSON.
+
+## Mandatory visual quality correction
+Read quality-assurance/visual-admission.md before design work. Do not count or reuse experiments as visual assets unless admitted by the separate visual gate. Form & Motion Lab 04 is rejected visually; it may be consulted only for isolated technical behavior. Prioritize actual visual benchmark acquisition and art direction rather than increasing pattern or experiment counts. If only E1 page text is available, report that visual study is blocked. No high-quality claim from functionality, contrast math or automated screenshot generation alone.

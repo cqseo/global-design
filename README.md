@@ -74,3 +74,8 @@
 - [18 motion briefs](motion-design/pattern-library.md) · [12 component briefs](component-library/implementation-briefs.md)
 - [Form & Motion experiment](experiments/form-motion/README.md) · [Test evidence](experiments/form-motion/test-results.json)
 - [Atlas sync](experiments/visual-atlas/sync.py)
+
+
+## Visual quality correction
+- [Visual admission standard](quality-assurance/visual-admission.md): distinguishes technical fixtures, design candidates and approved visual references.
+- Form & Motion is a technical fixture with rejected visual quality, not a design showcase. No existing experiment is currently classified as an approved visual reference.

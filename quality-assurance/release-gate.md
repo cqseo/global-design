@@ -10,3 +10,6 @@ Score 100: brand 15; visual coherence 15; type 10; layout 10; assets 10; task UX
 - Performance target (field p75 where available): LCP <=2.5s, INP <=200ms, CLS <=0.1. Lab tests are diagnostic, not field proof.
 - Report screenshot paths, browser/version, tests, observed failures, score evidence and fixes. No claim of compliance based on automation alone.
 Sources: https://www.w3.org/TR/WCAG22/ ; https://web.dev/articles/vitals ; https://vercel.com/design/guidelines
+
+## Separate visual admission (mandatory for design references)
+Apply [visual-admission.md](visual-admission.md) before claiming premium/professional visual quality. Functional test results cannot override visual rejection. Technical fixtures remain separate from design candidates and approved references. If actual visual benchmark evidence is unavailable, state that gap and do not approve. A user rejection blocks visual admission regardless of test results.

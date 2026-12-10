@@ -41,3 +41,6 @@ Added 16 verified upstream font license records, 30 authored pairing proposals, 
 
 ## Batch 10
 18 authored motion pattern briefs, 12 component implementation briefs, and fourth local experiment Form & Motion (12/12 functional viewport/motion combinations passed). Added Atlas data-sync script, connector-side structural data equality check: true. No new external case reviews, new verified fonts or palettes. Visual Atlas browser UI and full cross-browser/accessibility testing remain pending; WebGL and Canvas are proposals, not implemented.
+
+## Owner feedback correction (2026-12-10)
+Lab 04 visual quality rejected; retain as technical regression fixture only. Existing four experiments are implementation studies, not approved visual references. Approved visual references: 0. The 12/12 functional checks remain valid within their stated scope. Stop optimizing experiment counts; prioritize visual evidence, benchmark comparison, distinct art direction, high-quality imagery and independent visual approval. No new design or external site audit in this correction.
