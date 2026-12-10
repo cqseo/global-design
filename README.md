@@ -56,3 +56,9 @@
 ## Batch 07: art direction atlas
 - [30 style playbooks](design-styles/catalog.md) · [Selection matrix](design-styles/selection-matrix.md) · [Historical source notes](design-styles/source-notes.md)
 - [Adaptive component layout](design-engineering/adaptive-layout.md)
+
+
+## Batch 08: industry and locale atlas
+- [50 industry profiles](industry-research/playbook.md) · [TSV index](industry-research/profiles.tsv)
+- [30 locale entries](cultural-aesthetics/locale-index.tsv) · [Japan retail](cultural-aesthetics/japan-retail.md) · [Service localization](cultural-aesthetics/service-localization.md)
+- [Layout](layout-patterns/observed-batch-05.md) · [Interaction](interaction-patterns/observed-batch-05.md) · [Conversion](conversion-patterns/observed-batch-05.md)

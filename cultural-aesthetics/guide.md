@@ -18,3 +18,6 @@ Local taste is a hypothesis, not a fixed property of nationality. Sample current
 | India | multiple scripts, network/device constraints, local payment needs |
 ## Procedure
 For each market: document audience segment, language, five reference URLs, date/viewport, observed typography/layout/photo/CTA patterns, accessibility and trust, competing examples, one testable design hypothesis. Validate through native speakers or user sessions; use locale-aware Intl APIs, not IP-only assumptions. Honor explicit language settings. No cultural/religious claims without sources; no exclusion based on race or ethnicity.
+
+## 30 locale-specific research entries
+See [locale index](locale-index.tsv). These entries are a queue of localization checks, not 30 completed aesthetic dossiers. Preserve existing regional coverage even when a locale is not yet in this index. Validate formatting and script behavior using W3C internationalization guidance (https://www.w3.org/International/techniques/authoring-html, retrieved 2026-12-10), runtime Intl and native review. Never infer consumer preferences from currency, nationality or a single website.

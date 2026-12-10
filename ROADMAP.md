@@ -4,14 +4,15 @@
 | Skill/tool references | 30 | 60 | registry entries, not installed |
 | Style summaries | 30 | 30 | taxonomy |
 | Style playbooks | 30 | 30 | authored proposals; render and evidence validation pending |
-| Website candidates | 164 | 1000 | distinct URLs in queue |
-| Observed cases (E1) | 28 | 1000 | public page content, not visual audits |
+| Website candidates | 172 | 1000 | distinct URLs in queue |
+| Observed cases (E1) | 38 | 1000 | public page content, not visual audits |
 | Audited cases (E3) | 0 | 1000 | desktop/mobile and flow evidence required |
-| Locale research clusters | 14 | 30 | hypotheses, not validated dossiers |
-| Industry playbooks | 10 | 50 | initial rows |
-| Layout patterns | 38 | 500 | authored seed rules |
-| Interaction patterns | 29 | 300 | authored seed rules |
-| Conversion patterns | 23 | 200 | authored seed rules |
+| Locale research clusters | 14 | 30 | original broad clusters |
+| Locale-specific research entries | 30 | 30 | validation queue, not completed aesthetic dossiers |
+| Industry playbooks | 50 | 50 | preliminary authored profiles; industry validation pending |
+| Layout patterns | 45 | 500 | authored seed rules |
+| Interaction patterns | 35 | 300 | authored seed rules |
+| Conversion patterns | 28 | 200 | authored seed rules |
 Priorities: (1) verify skill URLs, versions and licenses; (2) audit X-Claude and 10 product sites with actual screenshots; (3) native-language research of Finland, Taiwan/Hong Kong, US local services; (4) build reproducible design experiments; (5) grow candidate pool with diversity and deduplication. Targets are not completed counts. No autonomous research job configured.
 
 ## Batch 02
@@ -31,3 +32,6 @@ Five existing candidate pages researched E1; added five layout, four interaction
 
 ## Batch 07
 30 distinct style playbooks, selection matrix, historical source notes and adaptive component layout guidance. Added 56 deduplicated design-source candidates (164 queue URLs). Reviewed public search excerpts from museums, design systems and official web docs; no new E1 homepage cases, no new E3 audits or runtime experiments. Style playbooks are proposed implementation rules, not validated cultural or aesthetic outcomes.
+
+## Batch 08
+Ten E1 records (including one degraded-state page), 8 new queue URLs; 50 preliminary industry profiles and 30 locale-specific validation entries, two additional localization notes, seven layout/six interaction/five conversion proposals. GOV.UK service-design and W3C internationalization documentation reviewed. No external E3 audits, no native-user tests, no new runtime experiments. StyleSeat/Drybar booking/Duolingo extraction blocked or iframe-only.

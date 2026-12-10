@@ -1,0 +1,51 @@
+group	id	industry	primary_job	page_sequence	proof	critical_qa
+digital-products	saas-ai	SaaS / AI	Evaluate and try a product	Workflow demo → use cases → plans → support	Real product state, terms, limits	Try/demo routes; usage errors
+digital-products	seo-utility	SEO utilities	Complete query	Input → result → explanation → related tasks	Actual output and method	Empty/invalid input; canonical routes
+digital-products	personality-tests	Personality tests	Complete test and understand results	Scope → questions → result → method → optional upgrade	Instrument limits, example report, cost	Back/resume; honest scores; export privacy
+digital-products	calendar	Calendar / cultural utility	Find today's answer	Today → lookup → variants → source → share	Licensed authoritative dates	Locale/date rollover; no match
+digital-products	spiritual	Spiritual / reflection	Reflect or practice	Practice → guide → source → optional routine	Tradition-specific sources and boundaries	No guilt/false promises; privacy
+digital-products	education	Education	Learn skill	Lesson preview → curriculum → practice → progress	Example content; accurate outcomes	Keyboard, feedback, resume
+digital-products	developer-tools	Developer tools	Integrate or debug	Example → docs → API/SDK → errors → support	Runnable example, version, auth limits	Copy, invalid token, errors
+digital-products	analytics	Analytics / dashboards	Understand and act on data	Summary → charts → filters → detail → export	Provenance, units, date range	Missing vs zero; comparison scales
+digital-products	creator-tools	Creator tools	Make and export artifact	Preview → create → refine → export	Editable state; format limits	Undo, save, export, long text
+digital-products	community	Community / social	Find, contribute and control visibility	Discovery → artifact → contribution → moderation	Community rules, visibility options	Block/report; privacy; empty feed
+local-services	spa	Spa / wellness	Choose and book treatment	Service → menu → environment → location → reserve	Actual premises, durations, price if supplied	Booking, tap-to-call, mobile
+local-services	hair-salon	Hair salon	Choose style and stylist	Services → style portfolio → stylists → booking	Real portfolio; skill/scope	Service/stylist selection; timing
+local-services	barber	Barber shop	Book haircut	Service menu → gallery → hours → appointment	Actual cuts and location	Walk-in vs booked; phone
+local-services	nail-salon	Nail salon	Choose treatment and finish	Menu → finish gallery → add-ons → book	Real work, treatment types, terms	Color not sole identifier; add-on price
+local-services	facial	Facial / skin care	Select appropriate service	Concern → treatment options → suitability → reserve	Accurate service scope; credentials if provided	No medical promises; consult path
+local-services	head-spa	Head spa	Understand session and book	Experience → duration/menu → actual equipment → reserve	Real process, contraindications if relevant	Mobile video fallback; booking consistency
+local-services	massage	Massage therapy	Select modality and duration	Service → duration → location → appointment	Accurate modality, lawful service claims	Consent; real booking and hours
+local-services	fitness	Fitness studio	Find class or program	Class types → schedule → instructor → trial	Real schedule, terms, suitable levels	Timezone, capacity; no fake slots
+local-services	restaurant	Restaurant	Inspect menu and reserve	Menu → location/hours → reservation → policies	Actual menu, dietary info where available	Date/party/availability; accessible menu
+local-services	home-services	Home services	Request service or quote	Coverage → problems solved → process → quote	Licensing/insurance only if verified	Service area; form; phone
+commerce	ecommerce	General e-commerce	Compare and buy	Catalog → detail → cart → checkout → help	Price, stock, shipping, returns	Variant selection; total price
+commerce	fashion	Fashion	Choose size/style	Collection → product → sizing → checkout	Actual materials, measurements, model info if consented	Size, color, stock, returns
+commerce	beauty-retail	Beauty retail	Find suitable product	Concern/finish → catalog → usage → buy	Ingredients, usage, claims substantiation	Allergen info where relevant; filters
+commerce	eyewear	Eyewear	Choose frame and lenses	Shape → product → dimensions → lens options → checkout	Real measurements, prescription rules	Frame fit, add-on total, privacy
+commerce	furniture	Furniture / interior	Fit product into space	Room → product → dimensions → delivery	Real scale, material, assembly	Measurements, stock, delivery
+commerce	gift-shop	Gifts / personalized goods	Create meaningful gift	Occasion → customize → preview → order	Actual preview, lead time, terms	Unicode names; final approval
+commerce	food-retail	Food retail	Choose food and delivery	Category → item → ingredients → fulfillment	Allergens, quantity, storage	Location, delivery, substitutions
+commerce	subscription-box	Subscription commerce	Understand recurring value	Sample → choose plan → terms → checkout	Billing interval, renewal, cancel	Price total; cancel clarity
+commerce	marketplace	Marketplace	Find credible seller and item	Search → filters → item/seller → checkout	Actual seller policies and fees	Disputes; seller vs platform role
+commerce	digital-download	Digital downloads	Buy correct file/license	Preview → format → terms → buy/download	License scope, supported files	Download failure; compatibility
+professional-b2b	manufacturing	B2B manufacturing	Evaluate capability and request quote	Industry → capabilities → evidence → RFQ	Specs, verified certifications, plant proof	File upload, units, quote path
+professional-b2b	packaging	Packaging	Find material and application	Market → material → specs → sample/RFQ	Product data, verified sustainability claims	Shared product IDs, spec download
+professional-b2b	industrial-equipment	Industrial equipment	Compare technical options	Application → model → spec → service/quote	Rated specs, safety manuals	Units, model filter, docs
+professional-b2b	logistics	Logistics	Assess coverage and shipment	Route/service → coverage → quote/track	Actual coverage, terms, timing basis	Tracking errors; timezone
+professional-b2b	architecture	Architecture / interiors	Assess project approach	Selected work → scope → process → inquiry	Authorized project photos and credits	Case navigation, accessible media
+professional-b2b	design-studio	Design studio	Assess relevant work	Positioning → projects → case → contact	Client-approved work, real role	Keyboard gallery; no drag-only
+professional-b2b	consulting	Consulting	Evaluate expertise	Problem → service → evidence → consultation	Actual expertise, attributable evidence	Clear scope, secure contact
+professional-b2b	legal	Legal services	Find appropriate assistance	Practice area → jurisdiction → lawyer → contact	Verified credentials and jurisdiction	No guaranteed outcomes; confidential form
+professional-b2b	accounting	Accounting / tax	Find suitable service	Service → eligibility → process → inquiry	Accurate scope, jurisdiction, qualifications	Secure info collection; no tax guarantees
+professional-b2b	real-estate	Real estate	Find and evaluate property	Search → listing → details → viewing	Current listings, fees, location	Filters, availability, accessible gallery
+public-and-experiences	travel	Travel experiences	Find suitable activity	Destination → experience → details → booking	Real dates, terms, inclusions	Timezone, cancellation, accessibility
+public-and-experiences	hotel	Hotel / resort	Choose stay	Location → rooms → availability → rate → book	Actual room photos, occupancy, total cost	Date/guest input, accessible options
+public-and-experiences	event	Events / tickets	Select event and attend	Schedule → details → tickets → confirmation	Actual venue, schedule, fees	Timezone, capacity, accessible ticket
+public-and-experiences	museum	Museum / culture	Plan visit or explore collection	Exhibition → visit info → ticket/collection	Accurate hours, rights, accessibility	Language, access, ticket rules
+public-and-experiences	nonprofit	Nonprofit	Understand work and support	Mission → verified work → ways to help	Transparent donation use and reports	Optional recurring gift clearly labeled
+public-and-experiences	government	Public services	Find and complete life task	Task → eligibility → steps → transaction → help	Authoritative source and updated guidance	Plain language, forms, non-digital alternative
+public-and-experiences	health-info	Health information	Find reliable guidance	Search → topic → source → care options	Clinical sources, review dates, limits	Urgent routes, no diagnosis by UI
+public-and-experiences	clinic	Clinic	Find service and appropriate care	Services → clinicians → location → appointment	Verified credentials, scope, contact	Emergency routing, privacy; no guarantees
+public-and-experiences	finance-tool	Financial calculator	Understand scenario	Inputs → result → assumptions → limitations	Transparent formula, no hidden terms	Units, edge cases, not personalized advice
+public-and-experiences	news-media	News / editorial	Understand topic and context	Headline → source/date → story → related	Attribution, correction policy, distinguish ads	Readable text; clear subscription terms

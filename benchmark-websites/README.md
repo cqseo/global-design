@@ -1,5 +1,5 @@
 # Website research index
-Candidate queue: [candidates.tsv](candidates.tsv) (164 total, including observed cases).
+Candidate queue: [candidates.tsv](candidates.tsv) (172 total, including observed cases).
 
 ## Observed (E1; public content, not visual audits)
 - [X-Claude](x-claude.md) — saas-10
@@ -46,3 +46,16 @@ Five E1 records; Metalab sparse, no rendered conclusions.
 
 ## Batch 07
 56 additional URL candidates (design systems, history, practice and studio sources). Some source excerpts were consulted for style profiles, but no new website case audit is counted. Design-source URLs are research leads, not necessarily product websites.
+
+## Batch 08: industry and localization
+- [drybar](drybar.md)
+- [zenni](zenni.md)
+- [mondi](mondi.md)
+- [muji-maintenance](muji-maintenance.md)
+- [ulta](ulta.md)
+- [opi](opi.md)
+- [ikea-japan](ikea-japan.md)
+- [klook-taiwan](klook-taiwan.md)
+- [1177](1177.md)
+- [suomi](suomi.md)
+StyleSeat, Drybar booking destination and Duolingo returned iframe-only content; not counted. MUJI is a maintenance-state observation, not normal commerce behavior. GOV.UK and W3C documentation consulted separately.

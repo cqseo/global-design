@@ -36,3 +36,6 @@ Before font acquisition read typography/font-licensing.md; define component stat
 
 ## Batch 07: select art direction deliberately
 Read design-styles/selection-matrix.md and the chosen profile under design-styles/profiles/. Distinguish sourced historical principles from authored modern adaptations; never present a cultural label as proof of local taste. Compare different compositions with the same content. For responsive components see design-engineering/adaptive-layout.md.
+
+## Batch 08: industry and locale routing
+Select the most specific relevant industry profile from industry-research/profiles.tsv and its group playbook; treat the suggested page sequence as a hypothesis. Use cultural-aesthetics/locale-index.tsv to identify local validation tasks, not aesthetic stereotypes. Read the relevant case evidence and verify service, business claims, terms, route and language behavior before release. If service is degraded, show accurate unavailable states, preserve useful information and avoid false active actions.

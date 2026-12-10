@@ -1,0 +1,31 @@
+locale	market	currency	validation_focus	evidence_or_status
+en-US	United States	USD	Local service phone/address and transparent terms	en-US service/retail case records: Drybar, Ulta, Woodhouse
+en-CA	Canada	CAD	Province and English/French preference	candidate
+fr-CA	Canada (French)	CAD	French terminology, regional language preference	candidate
+en-GB	United Kingdom	GBP	Postcode, dates, plain language and service eligibility	GOV.UK service manual
+en-IE	Ireland	EUR	Eircode and locally phrased service copy	candidate
+en-AU	Australia	AUD	State/timezone, delivery and address conventions	candidate
+en-NZ	New Zealand	NZD	Local spelling, date, shipping	candidate
+fi-FI	Finland	EUR	Name days, weekday/week conventions, Finnish spelling	Nimipäivät, Almanakka, Suomi.fi
+sv-SE	Sweden	SEK	Name days, week numbers, regional selection	Kalender.se, 1177
+nb-NO	Norway	NOK	Bokmål vs Nynorsk selection, local calendar	candidate
+da-DK	Denmark	DKK	Local dates, characters and address	candidate
+de-DE	Germany	EUR	Long compound labels, units, clear price conditions	candidate
+de-AT	Austria	EUR	Austrian German phrasing, dates and local terms	candidate
+de-CH	Switzerland	CHF	Multilingual selection, Swiss formatting	candidate
+fr-FR	France	EUR	French punctuation, accents, dates	candidate
+nl-NL	Netherlands	EUR	Local copy and date/address formats	candidate
+es-ES	Spain	EUR	Peninsular vocabulary and local date formats	candidate
+pt-PT	Portugal	EUR	European Portuguese terminology	candidate
+it-IT	Italy	EUR	Local service terminology and dates	candidate
+pl-PL	Poland	PLN	Declension, diacritics and currency	candidate
+ja-JP	Japan	JPY	Japanese line breaking, script, yen, local naming	MUJI maintenance, IKEA Japan
+ko-KR	South Korea	KRW	Hangul, local names, address order	candidate
+zh-Hant-TW	Taiwan	TWD	Traditional Chinese locale vocabulary, local place names	Pinkoi, PopDaily, Klook
+zh-Hant-HK	Hong Kong	HKD	Hong Kong terminology distinct from Taiwan	HK01 partial only
+en-SG	Singapore	SGD	Multilingual choice and address	candidate
+th-TH	Thailand	THB	Thai line breaks, calendar convention and native terms	candidate
+en-PH	Philippines	PHP	Language choice, gifting and local phrasing	candidate
+es-MX	Mexico	MXN	Mexican vocabulary, local address and currency	candidate
+pt-BR	Brazil	BRL	Brazilian Portuguese, locale-specific formats	candidate
+ar-SA	Saudi Arabia	SAR	RTL, mixed-script digits and calendar choice	candidate

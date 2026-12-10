@@ -22,7 +22,7 @@ tools-10	tools	https://www.timeanddate.com/	observed	E1
 commerce-01	commerce	https://www.aesop.com/	candidate	E0
 commerce-02	commerce	https://www.apple.com/	candidate	E0
 commerce-03	commerce	https://www.ikea.com/	candidate	E0
-commerce-04	commerce	https://www.muji.com/	candidate	E0
+commerce-04	commerce	https://www.muji.com/	observed	E1
 commerce-05	commerce	https://www.patagonia.com/	candidate	E0
 commerce-06	commerce	https://www.everlane.com/	candidate	E0
 commerce-07	commerce	https://www.allbirds.com/	candidate	E0
@@ -54,7 +54,7 @@ b2b-and-editorial-02	b2b-and-editorial	https://www.ideo.com/	candidate	E0
 b2b-and-editorial-03	b2b-and-editorial	https://www.ibm.com/	candidate	E0
 b2b-and-editorial-04	b2b-and-editorial	https://www.siemens.com/	candidate	E0
 b2b-and-editorial-05	b2b-and-editorial	https://www.tetrapak.com/	observed	E1
-b2b-and-editorial-06	b2b-and-editorial	https://www.mondigroup.com/	candidate	E0
+b2b-and-editorial-06	b2b-and-editorial	https://www.mondigroup.com/	observed	E1
 b2b-and-editorial-07	b2b-and-editorial	https://www.kone.com/	candidate	E0
 b2b-and-editorial-08	b2b-and-editorial	https://www.kinfolk.com/	candidate	E0
 b2b-and-editorial-09	b2b-and-editorial	https://www.itsnicethat.com/	candidate	E0
@@ -163,3 +163,11 @@ studio-global-12	studio-global	https://www.bureau-borsche.com/	candidate	E0
 studio-global-13	studio-global	https://www.order.design/	candidate	E0
 studio-global-14	studio-global	https://www.thisisreal.com/	candidate	E0
 studio-global-15	studio-global	https://www.futurebrand.com/	candidate	E0
+beauty-01	beauty	https://www.drybar.com/	observed	E1
+commerce-extra-01	commerce	https://www.zennioptical.com/	observed	E1
+beauty-02	beauty	https://www.ulta.com/	observed	E1
+beauty-03	beauty	https://www.opi.com/	observed	E1
+locale-jp-01	locale	https://www.ikea.com/jp/ja/	observed	E1
+locale-tw-03	locale	https://www.klook.com/zh-TW/	observed	E1
+locale-se-02	locale	https://www.1177.se/	observed	E1
+locale-fi-02	locale	https://www.suomi.fi/	observed	E1
