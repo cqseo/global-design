@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "browser": "Chromium 144.0.7559.96",
+  "scope": "local fixture, reduced motion",
+  "results": [
+    {
+      "width": 320,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "theme": true,
+      "svg_export": true,
+      "errors": []
+    }
+  ]
+}

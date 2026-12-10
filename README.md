@@ -39,3 +39,9 @@
 - [Nordic calendar](cultural-aesthetics/nordic-calendar.md) · [Traditional Chinese content](cultural-aesthetics/traditional-chinese-content.md)
 - [Daily utility experiment](experiments/daily-utility/README.md) · [Browser diagnostics](quality-assurance/automation.md)
 - [Layout](layout-patterns/observed-batch-02.md) · [Interaction](interaction-patterns/observed-batch-02.md) · [Conversion](conversion-patterns/observed-batch-02.md)
+
+
+## Batch 05
+- [Hero](hero-library/patterns.md) · [Results](result-design/playbook.md) · [Sharing](share-design/playbook.md) · [Creative coding](creative-coding/guide.md)
+- [Result Studio experiment](experiments/result-studio/README.md) · [Test results](experiments/result-studio/test-results.json)
+- [Layout](layout-patterns/observed-batch-03.md) · [Interaction](interaction-patterns/observed-batch-03.md) · [Conversion](conversion-patterns/observed-batch-03.md)

@@ -1,0 +1,2 @@
+# Result studio — Lab 02
+Original local fixture, fictional sample scores, two themes, SVG export, no external assets. Tested 2026-12-10 via Chromium 144.0.7559.96 / Python Playwright page.set_content; all six widths (320/375/390/768/1024/1440) no overflow or page errors, ink theme changed and downloaded SVG contained theme and sample marker. 390 screenshot reviewed: preview appears after controls on mobile; next revision should preview before export. Fixed English labels, no PNG, backend, social posting, complete accessibility or platform testing. Not production ready.

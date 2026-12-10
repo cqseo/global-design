@@ -1,0 +1,2 @@
+# Result reports
+Answer, interpretation, scale, methodology, limitations, optional next steps. Explain continuous traits as continuous, no fabricated clinical conclusions. Show actual sample and clear free/paid boundaries before testing. Distinguish unavailable from zero. Design score summary, detail, text alternatives, partial/empty/error/retry/expired states, export preview and accessible labels. Sources: Truity and 16Personalities case records; no result-page or paywall tests conducted. Validate real data, user comprehension and privacy before production.

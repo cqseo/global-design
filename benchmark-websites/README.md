@@ -1,5 +1,5 @@
 # Website research index
-Candidate queue: [candidates.tsv](candidates.tsv) (65 total, including observed cases).
+Candidate queue: [candidates.tsv](candidates.tsv) (108 total, including observed cases).
 
 ## Observed (E1; public content, not visual audits)
 - [X-Claude](x-claude.md) — saas-10
@@ -25,3 +25,12 @@ Desmos homepage returned no readable text on 2026-12-10; remains candidate. Tetr
 - [hallow](hallow.md)
 - [fresha](fresha.md)
 Access notes: HK01 extracted partly (candidate only); ELLE Taiwan inaccessible; www.hallow.com inaccessible but hallow.com accessible; remove.bg redirected to Canva, not counted as an independent observation. Local Chromium cannot resolve external hosts, so no third-party visual audits.
+
+## Batch 05
+- [truity-big-five](truity-big-five.md)
+- [16personalities-types](16personalities-types.md)
+- [letterboxd](letterboxd.md)
+- [arena](arena.md)
+- [framer](framer.md)
+- [typewolf](typewolf.md)
+Six E1 page records, including one additional page of 16Personalities. Awwwards inaccessible; queued only. Additional candidates unverified.

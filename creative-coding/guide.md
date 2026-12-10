@@ -1,0 +1,2 @@
+# Creative coding
+SVG for vector identity and diagrams; CSS for small transitions; Canvas 2D for many marks; WebGL/Three.js for genuine spatial tasks. Use shaders only with specific purpose and static fallback. Stop offscreen animation, respect reduced motion, cap pixel count, handle context loss, dispose resources, never block core interaction, test low-end mobile. Use reproducible non-sensitive seeds. No imported opaque scripts, no universal motion preset. WebGL/shader runtime tests pending.

@@ -27,3 +27,6 @@ Choose external resources through skills/routing-matrix.md and validate exact re
 
 ## Localization and implementation (batch 04)
 Use relevant locale dossiers as hypotheses, not prescriptions. Run quality-assurance/audit.py where a browser is available, review screenshots and complete manual gates. Experiment fixtures are examples for testing, not universal production templates. Preserve core user task before promotional text. Report network blocks, failed checks and untested dimensions explicitly.
+
+## Batch 05 routing
+Use hero-library/patterns.md for composition; result-design/playbook.md and share-design/playbook.md for results and export; creative-coding/guide.md for procedural visuals. Local experiments are not universal templates. Test preview and exported bytes, privacy and locale.
