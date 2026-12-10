@@ -1,0 +1,11 @@
+# Interaction patterns
+- Immediate feedback for form submit: loading, success, retryable error; prevent duplicate requests.
+- Accessible dialog: focus management, Escape, return focus, backdrop, visible close.
+- Copy action: clear label, success only after clipboard resolves, fallback.
+- Share result: useful preview, native share with copy fallback, no sensitive default content.
+- Locale switch: equivalent route, preserve form state where appropriate, persist explicit choice.
+- Tabs: keyboard behavior and distinct selected state; deep link when useful.
+- Expand detail: native button, aria-expanded, no layout jump that loses context.
+- Motion: short intentional transitions with reduced-motion variant and no essential hidden content.
+- Calendar picker: locale-aware labels, keyboard navigation and explicit timezone when relevant.
+- Checkout: prevent double submission, show confirmed state only on verified backend response.

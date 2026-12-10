@@ -1,0 +1,20 @@
+---
+name: global-design
+description: Research, design, redesign and audit distinctive, culturally appropriate, accessible and conversion-aware websites. Use for art direction, UI/UX, landing pages, tools, commercial sites and visual QA.
+---
+# Global Design orchestration
+## Inputs
+Identify user job, audience, language/locale, traffic source, device mix, primary action, business model, existing constraints and content. Mark assumptions; do not invent business facts.
+## Routing
+1. Read industry-research/playbook.md and cultural-aesthetics/guide.md. Research comparable local products; extract actual patterns rather than national stereotypes.
+2. Choose one primary art direction from design-styles/catalog.md, one complementary direction only if justified. Use Hallmark OR frontend-design as primary creative lead; UI/UX Pro Max for systematic decisions; Taste for selective critique; Impeccable for final refinement. See skills/catalog.md; do not blindly load all.
+3. Create project DESIGN.md using templates/DESIGN.md. Define visual thesis, type roles, layout, tokens, imagery, interaction, responsive behavior and non-goals. Compare two distinct concepts when starting from scratch.
+4. Map journey and content hierarchy before styling. Every page has a primary job; every section earns its position. Prefer real product evidence, credible photography, honest copy.
+5. Build representative hero and one critical flow first. Inspect rendered desktop/mobile. Refine before expanding.
+6. Implement using semantic HTML, scoped CSS where applicable, shared tokens and accessible controls; preserve existing integrations. Use animation/3D only where it communicates, with reduced-motion and fallback.
+7. Apply quality-assurance/release-gate.md; use actual browser screenshots, keyboard and flow tests. Never mark unrun tests passed.
+8. Deliver a decision log: selected direction, source cases, key changes, QA evidence, remaining blockers. Store new transferable patterns in this repository.
+## Research mode
+For a URL, record public evidence; inspect layout, typography, color, visual assets, interaction, mobile, conversion and implementation clues. Separate observed, inferred, unknown. For collection tasks use research/protocol.md and update ROADMAP.md.
+## Conflict resolution
+User constraints and truthful content > usability/accessibility > business task > project design tokens > chosen art direction > optional skill heuristics. Never impose a global look. Do not alter pricing, payments, auth, SEO indexability or booking links without scope.
