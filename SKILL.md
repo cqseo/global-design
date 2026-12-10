@@ -30,3 +30,6 @@ Use relevant locale dossiers as hypotheses, not prescriptions. Run quality-assur
 
 ## Batch 05 routing
 Use hero-library/patterns.md for composition; result-design/playbook.md and share-design/playbook.md for results and export; creative-coding/guide.md for procedural visuals. Local experiments are not universal templates. Test preview and exported bytes, privacy and locale.
+
+## Batch 06: visual quality loop
+Before font acquisition read typography/font-licensing.md; define component states with component-library/state-matrix.md and visual-assets/photography-brief.md when photography is needed. Apply quality-assurance/design-critic.md with rendered evidence, fix and retest before release. Export flows must preview before action, preserve privacy and verify actual downloaded files.

@@ -1,48 +1,84 @@
 {
   "date": "2026-12-10",
-  "browser": "Chromium 144.0.7559.96",
-  "scope": "local fixture, reduced motion",
+  "browser": "144.0.7559.96",
+  "scope": "local Chromium via page.set_content, reduced motion; no social platform integration",
   "results": [
     {
       "width": 320,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     },
     {
       "width": 375,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     },
     {
       "width": 390,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     },
     {
       "width": 768,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     },
     {
       "width": 1024,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     },
     {
       "width": 1440,
       "overflow": false,
+      "preview_before_export": true,
       "theme": true,
       "svg_export": true,
+      "png_export": true,
+      "png_dimensions": [
+        1200,
+        1260
+      ],
       "errors": []
     }
   ]

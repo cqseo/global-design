@@ -4,13 +4,13 @@
 | Skill/tool references | 30 | 60 | registry entries, not installed |
 | Style summaries | 30 | 30 | initial taxonomy, not detailed profiles |
 | Website candidates | 108 | 1000 | distinct URLs in queue |
-| Observed cases (E1) | 23 | 1000 | public page content, not visual audits |
+| Observed cases (E1) | 28 | 1000 | public page content, not visual audits |
 | Audited cases (E3) | 0 | 1000 | desktop/mobile and flow evidence required |
 | Locale research clusters | 14 | 30 | hypotheses, not validated dossiers |
 | Industry playbooks | 10 | 50 | initial rows |
-| Layout patterns | 33 | 500 | authored seed rules |
-| Interaction patterns | 25 | 300 | authored seed rules |
-| Conversion patterns | 20 | 200 | authored seed rules |
+| Layout patterns | 38 | 500 | authored seed rules |
+| Interaction patterns | 29 | 300 | authored seed rules |
+| Conversion patterns | 23 | 200 | authored seed rules |
 Priorities: (1) verify skill URLs, versions and licenses; (2) audit X-Claude and 10 product sites with actual screenshots; (3) native-language research of Finland, Taiwan/Hong Kong, US local services; (4) build reproducible design experiments; (5) grow candidate pool with diversity and deduplication. Targets are not completed counts. No autonomous research job configured.
 
 ## Batch 02
@@ -24,3 +24,6 @@ Eight additional E1 website records, five new queue entries (including partial H
 
 ## Batch 05
 Six E1 page records (five newly reviewed sites and one extra page); 38 unverified additional leads, 108 URLs total. Six layout, five interaction, four conversion proposals. Hero, result, share, creative coding guides; second original experiment, SVG export and six viewport tests passed locally. No external visual audits. Awwwards inaccessible.
+
+## Batch 06
+Five existing candidate pages researched E1; added five layout, four interaction, three conversion proposals. New font licensing, component states, critic and photography guides. Revised Result Studio preview order and added PNG; six viewport tests passed locally (SVG and 1200x1260 PNG). No third-party E3 audits; Google Fonts FAQ and Fontshare extraction insufficient.

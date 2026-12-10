@@ -69,13 +69,13 @@ culture-12	culture	https://www.16personalities.com/personality-types	observed	E1
 social-01	social	https://letterboxd.com/	observed	E1
 social-02	social	https://www.are.na/	observed	E1
 design-01	design	https://www.typewolf.com/	observed	E1
-design-studio-01	design-studio	https://www.instrument.com/	candidate	E0
+design-studio-01	design-studio	https://www.instrument.com/	observed	E1
 design-studio-02	design-studio	https://www.basicagency.com/	candidate	E0
 design-studio-03	design-studio	https://www.madebyshape.co.uk/	candidate	E0
 design-studio-04	design-studio	https://studiodumbar.com/	candidate	E0
-design-studio-05	design-studio	https://www.ustwo.com/	candidate	E0
-design-studio-06	design-studio	https://www.metalab.com/	candidate	E0
-design-studio-07	design-studio	https://www.hellomonday.com/	candidate	E0
+design-studio-05	design-studio	https://www.ustwo.com/	observed	E1
+design-studio-06	design-studio	https://www.metalab.com/	observed	E1
+design-studio-07	design-studio	https://www.hellomonday.com/	observed	E1
 design-studio-08	design-studio	https://www.anagrama.com/	candidate	E0
 creative-01	creative	https://www.awwwards.com/	candidate	E0
 creative-02	creative	https://www.siteinspire.com/	candidate	E0
@@ -91,7 +91,7 @@ type-01	type	https://fonts.google.com/	candidate	E0
 type-02	type	https://www.fontshare.com/	candidate	E0
 type-03	type	https://www.futurefonts.xyz/	candidate	E0
 type-04	type	https://www.fontsquirrel.com/	candidate	E0
-type-05	type	https://fontsinuse.com/	candidate	E0
+type-05	type	https://fontsinuse.com/	observed	E1
 type-06	type	https://www.typography.com/	candidate	E0
 type-07	type	https://klim.co.nz/	candidate	E0
 type-08	type	https://www.grillitype.com/	candidate	E0

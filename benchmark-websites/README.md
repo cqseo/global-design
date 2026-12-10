@@ -34,3 +34,12 @@ Access notes: HK01 extracted partly (candidate only); ELLE Taiwan inaccessible; 
 - [framer](framer.md)
 - [typewolf](typewolf.md)
 Six E1 page records, including one additional page of 16Personalities. Awwwards inaccessible; queued only. Additional candidates unverified.
+
+
+## Batch 06
+- [instrument](instrument.md)
+- [metalab](metalab.md)
+- [hello-monday](hello-monday.md)
+- [ustwo](ustwo.md)
+- [fonts-in-use](fonts-in-use.md)
+Five E1 records; Metalab sparse, no rendered conclusions.
