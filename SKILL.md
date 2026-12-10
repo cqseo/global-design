@@ -42,3 +42,6 @@ Select the most specific relevant industry profile from industry-research/profil
 
 ## Batch 09: select visual assets
 Use typography/pairings.json, color-systems/palettes.json and hero-library/briefs.json as starting candidates. Choose by actual task and art direction, not random combinations. Verify font files/revision/license, native glyph coverage, actual layout and interaction contrast. Palette math covers designated opaque pairs only; use quality-assurance/check-palettes.py and manual browser checks. Compare two concepts in the offline visual atlas if useful; its font fallback and hero text briefs are not production proofs.
+
+## Batch 10: motion and component engineering
+Select motion patterns from motion-design/pattern-library.md and component-library/implementation-briefs.md. Default static where motion has no task value, prefer native semantic controls, preserve explicit user motion preference and visible feedback. Use local Form & Motion only as a starting point, not a global look. Run real browser tests and manual accessibility checks; validate Atlas data using sync.py --check after changing the canonical JSON.

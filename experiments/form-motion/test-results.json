@@ -1,0 +1,68 @@
+{
+  "browser": "144.0.7559.96",
+  "date": "2026-12-10",
+  "sha256": "e4c33a44d0dd56d5297542688949ffc6e57149e2828dcb436d19a303265b6e56",
+  "scope": "local page.set_content, functional checks, not animation performance or full a11y",
+  "rows": [
+    {
+      "width": 320,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "motion": "no-preference",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "motion": "no-preference",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "motion": "no-preference",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "motion": "no-preference",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 1024,
+      "motion": "no-preference",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "motion": "reduce",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "motion": "no-preference",
+      "pass": true
+    }
+  ]
+}

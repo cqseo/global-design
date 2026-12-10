@@ -38,3 +38,6 @@ Ten E1 records (including one degraded-state page), 8 new queue URLs; 50 prelimi
 
 ## Batch 09
 Added 16 verified upstream font license records, 30 authored pairing proposals, 30 authored palettes (270 designated opaque contrast pairs passed by calculation; lowest text 5.625:1, lowest tested UI 6.295:1), and 24 hero implementation briefs expanding the earlier 10 directions. Added offline visual-atlas comparison experiment and a repeatable palette checker. No font binaries, browser rendering tests, new E1 or E3 case studies. Third local experiment is authored but not yet browser-tested.
+
+## Batch 10
+18 authored motion pattern briefs, 12 component implementation briefs, and fourth local experiment Form & Motion (12/12 functional viewport/motion combinations passed). Added Atlas data-sync script, connector-side structural data equality check: true. No new external case reviews, new verified fonts or palettes. Visual Atlas browser UI and full cross-browser/accessibility testing remain pending; WebGL and Canvas are proposals, not implemented.

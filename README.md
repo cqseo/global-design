@@ -68,3 +68,9 @@
 - [Font pairing atlas](typography/pairings.md) · [License records](typography/font-sources.json)
 - [30 palettes](color-systems/palettes.md) · [Contrast checker](quality-assurance/check-palettes.py)
 - [24 hero briefs](hero-library/briefs.md) · [Offline visual atlas](experiments/visual-atlas/README.md)
+
+
+## Batch 10: interaction engineering
+- [18 motion briefs](motion-design/pattern-library.md) · [12 component briefs](component-library/implementation-briefs.md)
+- [Form & Motion experiment](experiments/form-motion/README.md) · [Test evidence](experiments/form-motion/test-results.json)
+- [Atlas sync](experiments/visual-atlas/sync.py)
