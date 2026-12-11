@@ -23,3 +23,5 @@ No live changes from an audit or repository-system task. Preserve backups and a 
 
 ## Public render truth (2026-12-11)
 Before assigning aesthetic faults, distinguish public live render, authenticated draft, cached page and candidate. Capture public desktop/mobile, requested/final URL and timestamp; record visible styles and asset readiness. If source and live visual differ, describe both and do not invent cause. Use quality-assurance/live-capture.md. Consent overlays, unrendered media and navigation timeouts remain partial reference evidence and cannot satisfy the three-reference gate. Screenshots alone never prove critical flow preservation.
+
+Before integrating either prototype, apply [prototype iteration gate](../quality-assurance/prototype-iteration.md): compare actual content, critique rendered revisions, verify image roles, and rerun viewport checks. Prototypes may be delivered for feedback even when visual references or asset permissions are incomplete, but never approved or published.

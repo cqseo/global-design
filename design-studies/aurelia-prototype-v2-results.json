@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-11",
+  "candidate": "aurelia-preview-v2",
+  "source": "Actual authorized remote Chromium/Puppeteer test output; first viewport and basic DOM/interaction tests only",
+  "results": [
+    {
+      "w": 320,
+      "mode": "arrival",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "menu": true,
+      "errors": []
+    },
+    {
+      "w": 320,
+      "mode": "care",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "accordion": true,
+      "menu": true,
+      "errors": []
+    },
+    {
+      "w": 390,
+      "mode": "arrival",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "menu": true,
+      "errors": []
+    },
+    {
+      "w": 390,
+      "mode": "care",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "accordion": true,
+      "menu": true,
+      "errors": []
+    },
+    {
+      "w": 768,
+      "mode": "arrival",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "errors": []
+    },
+    {
+      "w": 768,
+      "mode": "care",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "accordion": true,
+      "errors": []
+    },
+    {
+      "w": 1024,
+      "mode": "arrival",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "errors": []
+    },
+    {
+      "w": 1024,
+      "mode": "care",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "accordion": true,
+      "errors": []
+    },
+    {
+      "w": 1440,
+      "mode": "arrival",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "errors": []
+    },
+    {
+      "w": 1440,
+      "mode": "care",
+      "overflow": false,
+      "images": true,
+      "booking": true,
+      "quickOrList": true,
+      "serviceCount": 7,
+      "accordion": true,
+      "errors": []
+    }
+  ],
+  "visualAdmission": "not-approved",
+  "notes": [
+    "Actual 1440 and 390 screenshots inspected for both concepts; not stored in public repository.",
+    "No final route-preservation, keyboard, accessibility, conversion, no-JS or cross-browser validation.",
+    "Preview HTML and screenshot files retained in non-public temporary work area; user received standalone HTML; external public image loads require network."
+  ]
+}

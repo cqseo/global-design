@@ -106,3 +106,6 @@ node engine/test.mjs
 
 ## V2 live visual evidence
 - [Public-browser capture tool](quality-assurance/live-capture.md) and [Aurelia live visual review](design-studies/aurelia-live-visual-review.md). Four comparator sites investigated, partial states explicitly marked; actual Node v2 CLI test passed 15/15. No new approved visual design.
+
+## V2.2 working candidate comparison
+[Commercial prototype comparison](design-studies/aurelia-prototype-v2.md) · [10 actual viewport/interaction results](design-studies/aurelia-prototype-v2-results.json) · [prototype iteration gate](quality-assurance/prototype-iteration.md). Functional results passed; visual admission remains pending.

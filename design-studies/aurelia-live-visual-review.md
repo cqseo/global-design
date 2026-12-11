@@ -31,3 +31,6 @@ B — Care: service-first opening: treatment choices and concise outcome-neutral
 Both preserve service destinations, booking, contact info and business facts. Compare at 1440 and 390 only after asset provenance and image relevance checked. No new candidate rendered yet; no direction approved. 
 ## Gate
 Baseline visual capture exists, but original functional routes/booking/SEO/analytics baseline remains incomplete. One comparator has both viewports inspected without obvious blocking overlay, other three partial. Three complete references are not established. Do not count partial captures as complete visual evidence or E3 flow audits. No production change.
+
+
+Follow-up: two working homepage design candidates and a corrective render iteration were completed. See [Aurelia prototype v2](aurelia-prototype-v2.md). Existing booking route is a phone appointment inquiry. No independent visual acceptance.
