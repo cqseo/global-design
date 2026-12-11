@@ -1,3 +1,6 @@
 audit-output/
 __pycache__/
 .venv/
+
+# Project-local evidence and manifests (not public)
+.global-design-runs/

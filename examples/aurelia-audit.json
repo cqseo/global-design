@@ -1,0 +1,70 @@
+{
+  "mode": "upgrade",
+  "target": "https://aureliawellnessspa.com/",
+  "audience": "Naples local spa customers (working assumption)",
+  "locale": "en-US",
+  "primary_job": "Understand treatments and choose booking",
+  "brand_truth": "Public home describes massage, head spa and facials; actual interior design renderings identified in markup, not verified premises photographs.",
+  "scope": "Audit and design proposal only; no live modifications",
+  "revision": "aurelia-audit-2026-12-11",
+  "baseline": {
+    "revision": "aurelia-audit-2026-12-11",
+    "status": "blocked",
+    "evidence": "HTML/CSS inspected via connected WordPress on 2026-12-11; full browser captures unavailable."
+  },
+  "references": [
+    {
+      "url": "https://www.aman.com/",
+      "status": "candidate"
+    },
+    {
+      "url": "https://www.sixsenses.com/",
+      "status": "candidate"
+    },
+    {
+      "url": "https://www.woodhousespas.com/",
+      "status": "candidate"
+    },
+    {
+      "url": "https://royaldayspafl.com/",
+      "status": "candidate"
+    },
+    {
+      "url": "https://wixomspa.com/",
+      "status": "candidate"
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend-design",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/frontend-design/SKILL.md",
+      "status": "read",
+      "guidance": "Real subject should drive hero; avoid emphasizing a single word by default; compare concepts with same real content; visual critique before claiming quality."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hospitality",
+      "composition": "Wide architectural image with a compact editorial heading and a clear treatment menu below; image caption always visible when rendering.",
+      "subject": "Aurelia interior and care",
+      "rationale": "Connects atmosphere to actual location without implying rendering is photograph.",
+      "assets": "Owner-approved design rendering or new verified premises photo; actual treatment imagery."
+    },
+    {
+      "id": "treatment",
+      "composition": "Treatment-led opening with a large accurate service photograph and a concise menu of bookable categories; environment shown separately later.",
+      "subject": "Actual head spa or body treatment",
+      "rationale": "Visitors recognize care immediately; avoid stock still-life as service proof.",
+      "assets": "Authorized treatment image; if generated, label illustrative and never imply staff/premises authenticity."
+    }
+  ],
+  "selected_concept": null,
+  "owner_approval_required": true,
+  "owner_feedback": "rejected",
+  "asset_review": {
+    "revision": "aurelia-audit-2026-12-11",
+    "status": "blocked",
+    "evidence": "Source image meaning inspected via HTML alt; full image review and rights pending."
+  }
+}

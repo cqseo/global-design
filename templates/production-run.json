@@ -1,0 +1,75 @@
+{
+  "mode": "upgrade",
+  "target": "",
+  "audience": "",
+  "locale": "",
+  "primary_job": "",
+  "brand_truth": "",
+  "scope": "",
+  "revision": "",
+  "requested_skill": null,
+  "baseline": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "references": [],
+  "skills": [],
+  "concepts": [],
+  "selected_concept": null,
+  "selection_reason": "",
+  "asset_review": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "design_plan": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "prototype": {
+    "status": "pending",
+    "revision": "",
+    "evidence": "",
+    "desktop": "",
+    "mobile": "",
+    "url_or_file": ""
+  },
+  "critique": {
+    "status": "pending",
+    "revision": "",
+    "evidence": "",
+    "reviewer": "",
+    "reviewer_type": "",
+    "findings": [],
+    "open_blockers": null
+  },
+  "owner_feedback": "pending",
+  "owner_approval_required": true,
+  "owner_approval": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "functional_review": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "preservation_review": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "rollback": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  },
+  "publish_authorization": {
+    "status": "pending",
+    "revision": "",
+    "evidence": ""
+  }
+}

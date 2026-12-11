@@ -1,0 +1,21 @@
+# Operating contract
+The production system has seven stages and two modes. It is executed by the host coding agent; role names are responsibilities, not automatically spawned agents. No paid API, browser, external skill runtime or deployment authority is assumed.
+
+| Stage | Deliverable | Gate |
+|---|---|---|
+| Intake | PRODUCT.md or equivalent, scope and run record | Product truth and primary job known; assumptions visible |
+| Research | incumbent baseline (upgrade) and three distinct visual references | actual desktop/mobile capture, URL, date and observations |
+| Direction | two different compositions; chosen DESIGN.md; asset brief | lead source actually read, subject-specific idea, rights and relevant images |
+| Prototype | working representative page and critical flow | rendered desktop/mobile and actual preview path |
+| Critique | separate critique, changes, repeat render | no unresolved visual blockers; required owner approval current |
+| Integration | complete requested scope and test matrix | task works and original functionality preserved |
+| Release | preview, decision log, reversible handoff | production release only with current explicit permission |
+
+Create a per-project run record using templates/production-run.json. Record a content hash, commit ID or stable candidate revision, and tie approval/test records to it; bump revision on materially changed candidate and rerun affected checks. Keep manifests/evidence locally unless approved for public sharing. `node engine/check.mjs <manifest>` reports the first blocked stage and all missing assertions. The checker does not open evidence files or detect false assertions; independently inspect them. Use manual verification if Node is unavailable. Partial previews can be delivered as unapproved candidates when appropriate, not represented as production-ready.
+
+## Design review loop
+A reviewer uses actual renders, not the builder's intentions. Assess subject fit, hierarchy, typography, composition, meaningful imagery, craft, density, mobile behavior and user path. Annotate specific region, issue, consequence, proposed correction and severity. Compare with observed references, not screenshot thumbnails. If no independent agent is available, present an explicit human review request after showing a working candidate; do not claim independence. Prior rejection must be addressed by a changed concept or targeted evidence-backed correction. After two failed rounds, stop repeating the same art direction; reevaluate the brief and assets.
+## Asset rule
+Prefer owner-supplied real photos, screenshots and product data. Source or generate illustrative assets only if appropriate and rights are clear. No invented premises, staff, testimonials, outcomes or screenshots presented as actual. Every asset should explain a service, product, proof or atmosphere. Use correct aspect and crop per viewport; keep rendering/illustration captions visible. A beautiful still life cannot substitute for an accurate service demonstration.
+## Shipping rule
+No live changes from an audit or repository-system task. Preserve backups and a reversible release path. Explicit publish authorization for the exact scope, not inferred from an unrelated request. Keep all critical actions discoverable without animation. A valid manifest is necessary process evidence, never proof of quality.

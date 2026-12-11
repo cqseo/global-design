@@ -1,4 +1,23 @@
-# Global Design 全球设计研究库
+# Global Design v2 — 全球网站设计生产系统
+
+输入一个网站 URL 或产品需求，输出有品牌辨识度、可操作、经过真实视觉审查的网站。不是自动套模板，不是单纯设计资料合集。
+
+| 工作模式 | 输入 | 交付 |
+|---|---|---|
+| 现有网站审美升级 | URL / 项目源代码 | 保留业务功能的新版实际网页预览、审查与变更记录 |
+| 从零设计 | 产品想法 / 简短需求 | 行业与用户研究、品牌艺术指导、实际可运行网站 |
+| 只审查 | URL / 页面 | 证据化问题清单，不修改线上 |
+ 
+**入口：[SKILL.md](SKILL.md)** · [操作合同](workflows/operating-contract.md) · [旧站升级](workflows/upgrade.md) · [从零设计](workflows/create.md) · [职责路由](workflows/roles.md) · [接入方式](integration/README.md)
+
+### 可执行验收
+```sh
+node engine/check.mjs examples/aurelia-audit.json
+node engine/test.mjs
+```
+[验收说明](engine/README.md) · [项目记录模板](templates/production-run.json) · [Aurelia 商业回归案例](design-studies/aurelia-redesign-regression.md)。验收程序检查记录完整性，不代替真实审美判断。当前版本为生产流程底座，尚未验证商业视觉成品，不是自动部署服务。
+
+## 原有设计知识库（继续保留）
 
 目标：持续积累可复用的设计知识、开源技能、真实网站案例、文化审美和质量标准，帮助 AI 交付具有独立品牌、当地适配和真实商业价值的网站。与 [global-human](https://github.com/cqseo/global-human) 互补：前者研究如何设计，后者研究人类需求。
 

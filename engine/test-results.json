@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11",
+  "scope": "route/evaluate/fixtures function bodies executed in isolated JavaScript; Node CLI and file execution not tested",
+  "results": [
+    {
+      "name": "complete synthetic",
+      "pass": true,
+      "next": "ready-for-authorized-release"
+    },
+    {
+      "name": "no screenshots",
+      "pass": true,
+      "next": "research"
+    },
+    {
+      "name": "duplicate sources",
+      "pass": true,
+      "next": "research"
+    },
+    {
+      "name": "skill label only",
+      "pass": true,
+      "next": "direction"
+    },
+    {
+      "name": "recolor only",
+      "pass": true,
+      "next": "direction"
+    },
+    {
+      "name": "missing prototype mobile",
+      "pass": true,
+      "next": "prototype"
+    },
+    {
+      "name": "owner rejects",
+      "pass": true,
+      "next": "critique"
+    },
+    {
+      "name": "self review",
+      "pass": true,
+      "next": "critique"
+    },
+    {
+      "name": "stale review",
+      "pass": true,
+      "next": "critique"
+    },
+    {
+      "name": "missing required approval",
+      "pass": true,
+      "next": "critique"
+    },
+    {
+      "name": "preservation fails",
+      "pass": true,
+      "next": "integration"
+    },
+    {
+      "name": "no publish permission",
+      "pass": true,
+      "next": "release"
+    },
+    {
+      "name": "new build routing",
+      "pass": true,
+      "next": "ready-for-authorized-release"
+    },
+    {
+      "name": "named Hallmark redesign",
+      "pass": true,
+      "next": "ready-for-authorized-release"
+    },
+    {
+      "name": "unnamed redesign",
+      "pass": true,
+      "next": "ready-for-authorized-release"
+    }
+  ]
+}

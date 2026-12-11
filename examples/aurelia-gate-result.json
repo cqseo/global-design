@@ -1,0 +1,66 @@
+{
+  "route": {
+    "mode": "upgrade",
+    "lead": "frontend-design",
+    "review": "impeccable",
+    "workflow": "workflows/upgrade.md"
+  },
+  "next": "research",
+  "preview_ready": false,
+  "release_ready": false,
+  "failures": [
+    {
+      "stage": "research",
+      "message": "Capture incumbent desktop/mobile and route/function baseline for this revision."
+    },
+    {
+      "stage": "research",
+      "message": "Need three distinct observed visual references, desktop and mobile evidence with notes."
+    },
+    {
+      "stage": "direction",
+      "message": "Select a concept with a reason tied to the brief."
+    },
+    {
+      "stage": "direction",
+      "message": "Verify asset provenance, relevance, crop and rights."
+    },
+    {
+      "stage": "direction",
+      "message": "Record revision-specific DESIGN.md and tokens."
+    },
+    {
+      "stage": "prototype",
+      "message": "Need runnable prototype and actual desktop/mobile captures."
+    },
+    {
+      "stage": "critique",
+      "message": "Require separate rendered review, explicit findings and zero unresolved visual blockers."
+    },
+    {
+      "stage": "critique",
+      "message": "Owner rejected visual direction; revise before proceeding."
+    },
+    {
+      "stage": "critique",
+      "message": "Required owner acceptance is absent for this revision."
+    },
+    {
+      "stage": "integration",
+      "message": "Verify interactions, responsive layout, accessibility and performance scope."
+    },
+    {
+      "stage": "integration",
+      "message": "Verify original routes, booking/payment, SEO, analytics and data against baseline as applicable."
+    },
+    {
+      "stage": "release",
+      "message": "Record rollback or reversible handoff."
+    },
+    {
+      "stage": "release",
+      "message": "Explicit authorization for production release is absent."
+    }
+  ],
+  "notice": "Manifest assertions only. Verify evidence contents and actual site separately; this program does not judge beauty, invoke skills, edit or publish."
+}

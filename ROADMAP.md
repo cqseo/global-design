@@ -48,3 +48,7 @@ Lab 04 visual quality rejected; retain as technical regression fixture only. Exi
 
 ## Source activation correction (2026-12-10)
 Owner rejected two subsequent OFFSET prototypes as still AI-looking. Retrieved six actual upstream entrypoint files at exact revisions; inspected relevant guidance and identified repeated generic defaults described by Anthropic Frontend Design. Updated agent pre-code instructions and visual gate to require real source use and actual visual benchmarks. No upstream scripts run, no new experiment or visual admission. Exact entrypoints pinned; full dependency and reference review remains pending.
+
+
+## v2 production refactor (2026-12-11)
+Replaced root orchestration with two explicit delivery modes and read-only audit route. Added role routing, evidence manifest, executable JS gate, 15 synthetic core-function checks (15 passed in authoring isolate), portable manual integration instructions, and Aurelia source-level commercial regression. Actual Hallmark/frontend-design/Impeccable entrypoint excerpts rechecked; Hallmark scope conflict corrected. No upstream launcher/checker execution, no Node CLI integration test, no new E3 visual audit, no approved commercial design, no live website changes. Next priority: actual browser reference capture, Aurelia two concept prototypes with authorized imagery, independent review and functional preservation; only then approve and expand.
