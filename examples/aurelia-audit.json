@@ -10,28 +10,44 @@
   "baseline": {
     "revision": "aurelia-audit-2026-12-11",
     "status": "blocked",
-    "evidence": "HTML/CSS inspected via connected WordPress on 2026-12-11; full browser captures unavailable."
+    "evidence": "Live desktop/mobile hero and full desktop captured and inspected 2026-12-11; earlier theme source differs. Critical route/function/SEO/analytics baseline pending. See design-studies/aurelia-live-evidence.json."
   },
   "references": [
     {
-      "url": "https://www.aman.com/",
-      "status": "candidate"
-    },
-    {
-      "url": "https://www.sixsenses.com/",
-      "status": "candidate"
-    },
-    {
-      "url": "https://www.woodhousespas.com/",
-      "status": "candidate"
-    },
-    {
       "url": "https://royaldayspafl.com/",
-      "status": "candidate"
+      "status": "partial",
+      "captured_at": "2026-12-11",
+      "desktop": "royal-1440.png",
+      "mobile": "royal-390.png",
+      "observation": "Desktop category navigation and separate language/booking controls; mobile logo, navigation trigger and booking/message actions. Gray hero background on both captures. Limits: Video or background did not appear during capture; do not infer it is permanently broken or treat image area as complete design.",
+      "evidence_scope": "project-local evidence filenames; not public assets"
     },
     {
       "url": "https://wixomspa.com/",
-      "status": "candidate"
+      "status": "observed",
+      "captured_at": "2026-12-11",
+      "desktop": "wixom-1440.png",
+      "mobile": "wixom-390.png",
+      "observation": "Actual treatment scene is a direct cue to service; large serif overlay and two clear actions. A white default-looking title/address header with magenta title visually conflicts with the dark warm hero. Mobile close crop obscures much of treatment context. Limits: First viewport only; mobile HTTP 304 in browser capture; no navigation/booking checks, not a quality-approved example.",
+      "evidence_scope": "project-local evidence filenames; not public assets"
+    },
+    {
+      "url": "https://www.woodhousespas.com/",
+      "status": "partial",
+      "captured_at": "2026-12-11",
+      "desktop": "woodhouse-1440.png",
+      "mobile": "woodhouse-390.png",
+      "observation": "Campaign photography displays branded gift-card box on dark blue and gold props, with restrained dark-blue brand navigation and visible gift/book controls. Cookie consent overlays lower viewport; desktop left campaign text not rendered in captured frame. Limits: Consent and animation/loading state unresolved. Product-specific campaign, not representative of treatment page.",
+      "evidence_scope": "project-local evidence filenames; not public assets"
+    },
+    {
+      "url": "https://www.aman.com/wellness",
+      "status": "partial",
+      "captured_at": "2026-12-11",
+      "desktop": "aman-1440.png",
+      "mobile": "",
+      "observation": "Centered wordmark, low-density navigation, relatively modest centered serif wellness title and readable restrained copy; large lower blank area in captured frame. Limits: Mobile first attempt timed out. No claim blank area is intentional or fully loaded.",
+      "evidence_scope": "project-local evidence filenames; not public assets"
     }
   ],
   "skills": [
@@ -65,6 +81,6 @@
   "asset_review": {
     "revision": "aurelia-audit-2026-12-11",
     "status": "blocked",
-    "evidence": "Source image meaning inspected via HTML alt; full image review and rights pending."
+    "evidence": "Live full desktop confirms service still-life mismatch and reused lounger image; source provenance and approved replacement photography pending."
   }
 }

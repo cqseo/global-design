@@ -19,3 +19,7 @@ A reviewer uses actual renders, not the builder's intentions. Assess subject fit
 Prefer owner-supplied real photos, screenshots and product data. Source or generate illustrative assets only if appropriate and rights are clear. No invented premises, staff, testimonials, outcomes or screenshots presented as actual. Every asset should explain a service, product, proof or atmosphere. Use correct aspect and crop per viewport; keep rendering/illustration captions visible. A beautiful still life cannot substitute for an accurate service demonstration.
 ## Shipping rule
 No live changes from an audit or repository-system task. Preserve backups and a reversible release path. Explicit publish authorization for the exact scope, not inferred from an unrelated request. Keep all critical actions discoverable without animation. A valid manifest is necessary process evidence, never proof of quality.
+
+
+## Public render truth (2026-12-11)
+Before assigning aesthetic faults, distinguish public live render, authenticated draft, cached page and candidate. Capture public desktop/mobile, requested/final URL and timestamp; record visible styles and asset readiness. If source and live visual differ, describe both and do not invent cause. Use quality-assurance/live-capture.md. Consent overlays, unrendered media and navigation timeouts remain partial reference evidence and cannot satisfy the three-reference gate. Screenshots alone never prove critical flow preservation.

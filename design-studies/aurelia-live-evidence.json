@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "scope": "Public live pages in Chromium via an authorized remote environment. Actual inspected captures, not complete E3 audits. No screenshots committed to public repository.",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "records": [
+    {
+      "id": "aurelia",
+      "url": "https://aureliawellnessspa.com/",
+      "desktop": "aurelia-1440.png",
+      "mobile": "aurelia-390.png",
+      "fullDesktop": "aurelia-1440-full.png",
+      "status": "observed-incumbent",
+      "observation": "Live overlay hero differs from previously read theme source: translucent dark header, full-width reception design rendering, very large contrasting italic word, two CTAs; mobile preserves both CTAs but uses a tall hero. Desktop full page confirms bordered service cards, repeated lounger image and still-life imagery for massage/head spa. Rendering captions are visible in live page.",
+      "limits": "No critical route, analytics, booking completion or mobile full-page inspection."
+    },
+    {
+      "id": "royal",
+      "url": "https://royaldayspafl.com/",
+      "desktop": "royal-1440.png",
+      "mobile": "royal-390.png",
+      "status": "partial",
+      "observation": "Desktop category navigation and separate language/booking controls; mobile logo, navigation trigger and booking/message actions. Gray hero background on both captures.",
+      "limits": "Video or background did not appear during capture; do not infer it is permanently broken or treat image area as complete design."
+    },
+    {
+      "id": "wixom",
+      "url": "https://wixomspa.com/",
+      "desktop": "wixom-1440.png",
+      "mobile": "wixom-390.png",
+      "status": "observed",
+      "observation": "Actual treatment scene is a direct cue to service; large serif overlay and two clear actions. A white default-looking title/address header with magenta title visually conflicts with the dark warm hero. Mobile close crop obscures much of treatment context.",
+      "limits": "First viewport only; mobile HTTP 304 in browser capture; no navigation/booking checks, not a quality-approved example."
+    },
+    {
+      "id": "woodhouse",
+      "url": "https://www.woodhousespas.com/",
+      "desktop": "woodhouse-1440.png",
+      "mobile": "woodhouse-390.png",
+      "status": "partial",
+      "observation": "Campaign photography displays branded gift-card box on dark blue and gold props, with restrained dark-blue brand navigation and visible gift/book controls. Cookie consent overlays lower viewport; desktop left campaign text not rendered in captured frame.",
+      "limits": "Consent and animation/loading state unresolved. Product-specific campaign, not representative of treatment page."
+    },
+    {
+      "id": "aman",
+      "url": "https://www.aman.com/wellness",
+      "desktop": "aman-1440.png",
+      "mobile": null,
+      "status": "partial",
+      "observation": "Centered wordmark, low-density navigation, relatively modest centered serif wellness title and readable restrained copy; large lower blank area in captured frame.",
+      "limits": "Mobile first attempt timed out. No claim blank area is intentional or fully loaded."
+    }
+  ]
+}

@@ -28,3 +28,7 @@ Existing catalogs, patterns, industry/locale dossiers and experiments are resour
 
 ## Definition of success
 The site communicates the actual product or brand, helps the intended visitor complete the job, is distinct from interchangeable AI templates, works at real screen sizes, and has evidence-backed visual acceptance. If any gate is blocked, report it and do not invent results. No claim that third-party skill runtime ran unless actually executed.
+
+
+## Live-versus-draft guard
+For URL requests use the public browser evidence before drawing conclusions from theme files or a CMS preview. Follow quality-assurance/live-capture.md. If the live site and backend differ, record observed evidence and unknown cause; do not edit the wrong version. Treat consent-obscured, missing media, or timed-out renders as partial, not full references.

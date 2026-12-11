@@ -16,3 +16,7 @@ Pinned Hallmark source (04977e15f3dfd6ee4b74c887dac3eb52665d6c92) says existing 
 ## Proposed design test
 Use the same verified service facts and Book Now destination for two compositions: (A) architecture-led with broad real/clearly labeled interior imagery and short treatment directory; (B) treatment-led with a relevant care image, direct service navigation and location atmosphere further down. Capture actual reference websites (Aman, Six Senses, Woodhouse, Royal Day Spa, Wixom Spa are candidate URLs, not new visual observations). Select only after evidence and actual image review. Preserve all existing service routes and booking links; verify real booking flow, no test booking submission. User has rejected current aesthetic; no new design accepted.
 [Run example](../examples/aurelia-audit.json) remains blocked at research. This case is not proof that any particular aesthetic style is inherently bad.
+
+
+## Follow-up live evidence (2026-12-11)
+See [actual public rendering review](aurelia-live-visual-review.md). Earlier split-hero and hidden-caption findings describe the previously inspected CSS, not the public appearance; live screenshots show full overlay hero and visible caption. Do not infer exact cause of divergence without verifying deployed version. The earlier service-image mismatch is confirmed in the full desktop capture. No full E3 audit or visual approval.
