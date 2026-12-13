@@ -1,11 +1,14 @@
+import {dirname,resolve} from 'node:path';
+import {verify} from './evidence.mjs';
 import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 function route(run){
+ if(run.mode==="audit")return {mode:"audit",lead:null,review:null,workflow:"workflows/audit.md"};
  const mode=run.mode;
  const lead=mode==="upgrade"?(run.requested_skill==="hallmark"?"hallmark":"frontend-design"):(mode==="create"?(run.requested_skill==="frontend-design"?"frontend-design":"hallmark"):null);
  return {mode,lead,review:"impeccable",workflow:mode==="upgrade"?"workflows/upgrade.md":mode==="create"?"workflows/create.md":null};
 }
-function evaluate(run){
+function evaluateAssertions(run){
  const failures=[];const add=(stage,msg)=>failures.push({stage,message:msg});const filled=x=>typeof x==="string"&&x.trim().length>0;const list=x=>Array.isArray(x)?x:[];const rev=run.revision;
  const same=x=>x&&filled(rev)&&x.revision===rev;
  const good=x=>same(x)&&x.status==="pass"&&filled(x.evidence);
@@ -27,7 +30,7 @@ function evaluate(run){
  if(!good(run.design_plan))add("direction","Record revision-specific DESIGN.md and tokens.");
  if(!good(run.prototype)||!filled(run.prototype?.desktop)||!filled(run.prototype?.mobile)||!filled(run.prototype?.url_or_file))add("prototype","Need runnable prototype and actual desktop/mobile captures.");
  const critique=run.critique||{};
- if(!good(critique)||!filled(critique.reviewer)||critique.reviewer==="builder-self"||!["independent-agent","human"].includes(critique.reviewer_type)||!list(critique.findings).length||critique.open_blockers!==0)add("critique","Require separate rendered review, explicit findings and zero unresolved visual blockers.");
+ if(!good(critique)||!filled(critique.reviewer)||critique.reviewer.trim().toLowerCase()==="builder-self"||!["independent-agent","human"].includes(critique.reviewer_type)||!list(critique.findings).length||critique.open_blockers!==0)add("critique","Require separate rendered review, explicit findings and zero unresolved visual blockers.");
  if(run.owner_feedback==="rejected")add("critique","Owner rejected visual direction; revise before proceeding.");
  if(run.owner_approval_required===true&&!(same(run.owner_approval)&&run.owner_approval.status==="pass"&&filled(run.owner_approval.evidence)))add("critique","Required owner acceptance is absent for this revision.");
  if(!good(run.functional_review))add("integration","Verify interactions, responsive layout, accessibility and performance scope.");
@@ -38,7 +41,41 @@ function evaluate(run){
  const previewBlockers=failures.filter(f=>stageOrder.indexOf(f.stage)<stageOrder.indexOf("release"));
  return {route:selected,next,preview_ready:previewBlockers.length===0,release_ready:failures.length===0,failures,notice:"Manifest assertions only. Verify evidence contents and actual site separately; this program does not judge beauty, invoke skills, edit or publish."};
 }
-export {route,evaluate};
-if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
- try {const path=process.argv[2];if(!path)throw Error('Usage: node engine/check.mjs <manifest.json>');const run=JSON.parse(readFileSync(path,'utf8'));if(!run||Array.isArray(run)||typeof run!=='object')throw Error('Expected object');const result=evaluate(run);console.log(JSON.stringify(result,null,2));process.exitCode=result.release_ready?0:2;}catch(e){console.error(e.message);process.exitCode=1;}
+// Synthetic policy tests explicitly use the v2 assertion-only function.
+// CLI decisions always go through inspectRun(), including on legacy manifests.
+export {route,evaluateAssertions,inspectRun as evaluate};
+export function inspectRun(run,root=process.cwd()){
+  if(run.mode==='audit'){
+    return {route:route(run),next:'read-only-audit',preview_ready:false,
+      release_ready:false,failures:[],notice:'Read only. No build, changes, submissions or release.'};
+  }
+  const policy=evaluateAssertions(run);
+  const {info,failures:artifacts}=verify(run,root);
+  const failures=[...policy.failures,...artifacts];
+  const order=['intake','research','direction','prototype','critique','integration','release'];
+  const has=(...stages)=>failures.some(f=>stages.includes(f.stage));
+  const next=order.find(s=>has(s))||'ready-for-authorized-release';
+  const rejected=run.owner_feedback==='rejected'||artifacts.some(f=>f.message.startsWith('Recorded rejection'));
+  const candidate=info.build&&run.prototype?.status==='pass'&&run.prototype.revision===run.revision&&
+    run.prototype.build_sha256===run.build.sha256&&!!run.prototype.url_or_file&&info.coverage.length>0&&info.preview_record;
+  const status={
+    candidate:candidate?'available':'unverified',
+    visual:rejected?'rejected':has('intake','research','direction','prototype','critique')?'pending':'review-recorded',
+    regression:has('integration','prototype')?'pending':'checks-recorded',
+    release:failures.length?'blocked':'authorized-recorded'
+  };
+  return {route:policy.route,next,status,evidence:info,preview_ready:!failures.some(f=>f.stage!=='release'),
+    release_ready:failures.length===0,failures,
+    notice:'Evidence checks inspect local files. A recorded review is not a judgment of aesthetics, live reachability or authenticity. No publication performed.'};
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  try{
+    const path=process.argv[2];
+    if(!path)throw Error('Usage: node engine/check.mjs <manifest.json>');
+    const run=JSON.parse(readFileSync(path,'utf8'));
+    if(!run||Array.isArray(run)||typeof run!=='object')throw Error('Expected object');
+    const result=inspectRun(run,dirname(resolve(path)));
+    console.log(JSON.stringify(result,null,2));
+    process.exitCode=result.release_ready||run.mode==='audit'?0:2;
+  }catch(e){console.error(e.message);process.exitCode=1}
 }

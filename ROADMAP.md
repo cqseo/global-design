@@ -59,3 +59,7 @@ Authorized network-enabled browser available. Inspected Aurelia desktop/mobile p
 
 ## V2.2 commercial prototype experiment (2026-12-11)
 Aurelia: inspected public treatment pages and actual phone booking destination. Two genuine homepage concepts authored as runnable HTML, tested in authorized remote Chromium, reviewed at 1440 and 390 and revised. Final revision 2 passed 10/10 scoped width/concept checks at 320/390/768/1024/1440. Actual screenshots reviewed; no independent approval, full flow/SEO/accessibility validation or approved commercial design. Same existing atmosphere asset limits both; replacement service and premises material needed. Prototype source/brand asset not committed to public research repo, only sanitized evidence and transferable gate. No live changes or new E3 cases.
+
+## v3 · 2026-12-13
+
+Added routing for short inputs, task-specific coverage, build binding, local image decoding, separate candidate/visual/regression/release states and two original browser fixtures. The packaging baseline is fictitious. No commercial approval or conversion improvement is claimed. Next validate on independent real briefs and inspect the entire path. Compare user tasks and quality across projects before adopting any house style.

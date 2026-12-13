@@ -1,4 +1,6 @@
 {
+  "version": 3,
+  "kind": "project",
   "mode": "upgrade",
   "target": "",
   "audience": "",
@@ -11,22 +13,28 @@
   "baseline": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": "",
+    "desktop": "",
+    "mobile": ""
   },
   "references": [],
   "skills": [],
   "concepts": [],
   "selected_concept": null,
   "selection_reason": "",
+  "tradeoff": "",
   "asset_review": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "design_plan": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "prototype": {
     "status": "pending",
@@ -34,7 +42,8 @@
     "evidence": "",
     "desktop": "",
     "mobile": "",
-    "url_or_file": ""
+    "url_or_file": "",
+    "build_sha256": ""
   },
   "critique": {
     "status": "pending",
@@ -43,33 +52,61 @@
     "reviewer": "",
     "reviewer_type": "",
     "findings": [],
-    "open_blockers": null
+    "open_blockers": null,
+    "build_sha256": ""
   },
   "owner_feedback": "pending",
   "owner_approval_required": true,
   "owner_approval": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "functional_review": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "preservation_review": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "rollback": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
+    "evidence": "",
+    "build_sha256": ""
   },
   "publish_authorization": {
     "status": "pending",
     "revision": "",
-    "evidence": ""
-  }
+    "evidence": "",
+    "build_sha256": ""
+  },
+  "page_type": "brand",
+  "extra_states": [],
+  "build": {
+    "directory": "candidate",
+    "entry": "index.html",
+    "sha256": "",
+    "sealed_at": "",
+    "revision": "",
+    "entry_path": ""
+  },
+  "captures": [],
+  "interactions": [],
+  "modules": [],
+  "feedback": [],
+  "concept_review": {
+    "status": "pending",
+    "revision": "",
+    "evidence": "",
+    "build_sha256": "",
+    "difference": ""
+  },
+  "limits": []
 }

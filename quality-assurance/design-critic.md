@@ -6,3 +6,7 @@ Example: Lab 02 preview placed after export. Consequence: action before review. 
 
 ## Owner feedback loop
 A failed aesthetic review is not remedied by adding more tests, documentation or effects. Inspect actual rendered evidence, identify concrete visual weaknesses, compare relevant high-quality benchmarks, revise art direction and obtain fresh review. Classify Lab 04 as a rejected visual reference / retained technical fixture. Follow visual-admission.md; no self-awarded visual approval.
+
+## Test the middle independently
+
+Hide the opening and ask whether the rest explains the product, gives credible evidence, and leads to a useful result. On a utility, test input and result before evaluating decoration. Compare the two actual studies with the same content. Record one observed trade-off and the practical difference in concept_review. Use the latest build and real end state in both viewports. A new adjective, a new image digest or a passed DOM assertion cannot substitute for this review.

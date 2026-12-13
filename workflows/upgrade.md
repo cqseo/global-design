@@ -7,3 +7,9 @@ Input: URL (and existing access or source if available).
 5. Build reversible preview, not immediate production patch. Test home and a representative interior page, shared header/footer and a critical action. Use real material where available; label temporary renderings. Separate CSS scopes; avoid overriding global theme in ways that leak into unrelated pages.
 6. Review desktop/mobile with independent reviewer or explicit user review. Fix objections before expanding. Verify original route/link/metadata/tracking behavior; test responsive navigation, forms, booking and pricing where applicable. Report tests not run.
 7. Deliver working preview and actual screenshots; publish only on explicit authorization after backup. Record reusable lesson sanitized in design-studies.
+
+## Deliver the requested experience
+
+Apply [design to code](design-to-code.md). Keep both alternatives visible at the highest-risk point and recommend one. Unless the user specified a design-only checkpoint, implement the recommended path through its end state. Do not make the visitor choose tools or styles. Record required states in the per-project sheet and recheck changed areas on mobile. Share an exploratory, working preview even if a later acceptance gate remains open.
+
+With URL-only access, separate a candidate from the live site. Do not imply preserved server actions without tests. Keep the submitted product when validation fails or buyers return to selection. Use a sandbox or a clearly marked local draft. Avoid real submissions.

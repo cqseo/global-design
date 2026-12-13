@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>折野包装 | 定制袋型选样与询价</title><meta name="description" content="按袋型与用途挑选样品，整理定制包装询价单。仅为虚构的本地示例。">
+<link rel="canonical" href="https://pack.example/pack.html"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="pack.css">
+<script defer src="lab.js"></script><script defer src="pouch.js"></script><script defer src="pack.js"></script></head>
+<body data-job="upgrade">
+<header id="review"></header>
+<header class="mast"><a class="wordmark" href="#catalog">Foldwild<span>折野包装</span></a>
+<nav><a href="#catalog">产品选型</a><a href="#spec">查看规格</a><a href="#quote">询价单</a></nav>
+<a class="compare" href="pack.html?original=1">对照原版</a></header>
+<main>
+<section id="catalog">
+  <div class="copy">
+    <div class="kicker">定制软包装 <i></i> 虚构样品</div>
+    <h1>找到合适的袋型</h1>
+    <p id="cue">选择要比较的包装，查看示意效果和可选规格。</p>
+    <div id="choices" role="group" aria-label="选择包装"></div>
+    <a class="primary" href="#spec">查看所选规格</a>
+  </div>
+  <figure><div id="product"></div><figcaption id="caption" aria-live="polite"></figcaption></figure>
+</section>
+<section id="spec">
+ <div class="specTitle"><span>样品规格</span><h2 id="kind"></h2><p id="descr"></p></div>
+ <div class="details"><dl id="specs"></dl><div class="specActions"><a href="#quote" class="primary">用这款询价</a><a href="#catalog">改选样品</a></div></div>
+</section>
+<section id="quote"><div><span>本地演示</span><h2>整理询价单</h2><p>表单只在本机生成草稿。没有接入供应商或发送邮件。</p></div>
+<form novalidate><label>已选样品<input id="chosen" readonly></label>
+<label>预估数量（个）<input type="number" inputmode="numeric" min="1" max="99999999" required id="qty" placeholder="例如 5000"></label>
+<label>补充要求（选填）<input id="memo" maxlength="160" placeholder="印刷、尺寸或其他要求"></label>
+<div id="message" role="alert"></div><button type="submit" class="primary">生成询价草稿</button><a class="return" href="#catalog">返回选型</a></form>
+</section></main><footer>Foldwild　/　虚构产品与参数，仅用于选型流程测试。<a href="#catalog">回到顶部</a></footer>
+<dialog id="draft"><div class="title"><b>询价草稿已生成</b><button aria-label="关闭" data-close>×</button></div><pre id="result"></pre>
+<button id="saveDraft" class="primary">下载草稿 TXT</button><button data-close>返回修改</button></dialog>
+</body></html>

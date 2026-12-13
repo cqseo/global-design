@@ -3,4 +3,8 @@ Required when two directions are requested or a redesign replaces the incumbent 
 ## Asset-role review
 For each significant image label intended role: brand identity, premises proof, treatment demonstration, atmosphere, product evidence, instructional diagram or decoration. Verify provenance, fit, crop and honest label. If a real service image is missing, use clear text or a truthful illustrative asset, not a misleading photo presented as real. Do not make a generic atmosphere still life the hero without explaining why it is characteristic of this brand. Actual client-approved original logo must be used for release; a low-res mask is prototype-only. Reject false claims and missing captions. 
 ## Functional versus visual result
-The separate visual gate remains mandatory. A visible button and zero overflow do not establish improved usability or aesthetics. Do not select a final art direction just because a functional test passes. If comparative references incomplete, deliver exploratory working candidates only. Preserve previous rejected variants as anti-references, not approved layout templates. 
+The separate visual gate remains mandatory. A visible button and zero overflow do not establish improved usability or aesthetics. Do not select a final art direction just because a functional test passes. If comparative references incomplete, deliver exploratory working candidates only. Preserve previous rejected variants as anti-references, not approved layout templates.
+
+## Full path check
+
+For each task type use [the required states](../workflows/design-to-code.md). Compare at 1440 and 390 CSS px. Inspect a full-page view for background and rhythm, then individual states at full size. For pinned or virtualized scenes scroll and capture them separately. Confirm a real result after the final action. The six-width release checks still apply. Record previous and revised evidence, retest and preserve limitations.
