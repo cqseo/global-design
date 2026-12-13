@@ -32,6 +32,29 @@ try{
     assert.deepEqual(readdirSync(tmp),[]);
   });
   test('analysis plus explicit implementation',()=>assert.equal(intake('分析一下 https://example.org/ 然后帮我改版').mode,'upgrade'));
+  test('no-write review phrased informally',()=>{
+    for(const text of ['只点评页面，暂时不写代码，给个评价。','只给我分析这个站','只看看这个新站','帮我看看改版效果，别写代码']){
+      assert.equal(start([text],tmp).mode,'audit');
+    }
+    assert.deepEqual(readdirSync(tmp),[]);
+  });
+  test('explicit design checkpoint writes nothing',()=>{
+    for(const text of ['先给我看方案，我确认后再写代码','只看两个设计方向','改版 https://pack.example/ 只给线框，不要改站','Wireframes only for https://pack.example/']){
+      const result=start([text],tmp);
+      assert.equal(result.plan_only,true);
+      assert.equal(result.manifest,undefined);
+    }
+    assert.deepEqual(readdirSync(tmp),[]);
+    assert.equal(intake('先给两个方案，然后直接实现').plan_only,false);
+  });
+  test('local update keeps existing project',()=>{
+    assert.equal(intake('只改中段和底部，保留首屏').mode,'upgrade');
+    assert.equal(intake('帮我重做页尾').mode,'upgrade');
+  });
+  test('URLs do not override user intent',()=>{
+    assert.equal(intake('参考 https://example.org/redesign 做一个新网站').mode,'create');
+    assert.equal(intake('https://example.org/audit-only').mode,'upgrade');
+  });
   test('minimal URL',()=>assert.equal(intake('https://example.org').mode,'upgrade'));
   test('reject invalid page type',()=>assert.throws(()=>start(['--type=missing','website'],tmp)));
   const f=start(['升级包装站 https://example.org/'],tmp).manifest;

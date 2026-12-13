@@ -12,7 +12,7 @@ node "$GD/engine/start.mjs" --type=b2b "升级 https://pack.example/ 保留询�
 node "$GD/engine/start.mjs" "仅分析 https://pack.example/"
 ```
 
-Accepts `--mode=create|upgrade|audit` and `--type=utility|brand|b2b`. An explicit read-only request wins. A bare URL suggests upgrade. An unclassified brief defaults to brand. Read the brief and verify routing. For audit only, return a report without creating project files. Other requests create an isolated folder, DESIGN.md, run.json, candidate/ and evidence/. Do not pass sensitive URLs or credentials on a command line.
+Accepts `--mode=create|upgrade|audit` and `--type=utility|brand|b2b`. An explicit read-only request wins. A bare URL suggests upgrade. An unclassified brief defaults to brand. Read the brief and verify routing. For audit only, return a report without creating project files. If the user wants to see studies before implementation, plan_only returns a recommendation to compare directions and stop. This also creates no files. Other requests create an isolated folder, DESIGN.md, run.json, candidate/ and evidence/. Do not pass sensitive URLs or credentials on a command line.
 
 ## Attach a revision
 
