@@ -6,7 +6,7 @@
 
 | 遇到的问题 | 从哪里开始 | 回到项目时要验证什么 |
 | --- | --- | --- |
-| 整页像几个模板拼起来，滚到一半失去重点 | [Godly](https://godly.website/) 找同行或任务相似的整站，从条目追到原站 | 记录开场、第一份证据、第二个决定和最后动作。缩小整页看相邻区段的主次，拿掉首屏后独立检查逻辑。 |
+| 整页像几个模板拼起来，滚到一半失去重点 | [Recent 的 Websites 目录](https://recent.design/websites)（原 [Godly 入口](https://godly.website/) 跳转至此）找同行或任务相似的整站，从条目追到原站 | 记录开场、第一份证据、第二个决定和最后动作。缩小整页看相邻区段的主次，拿掉首屏后独立检查逻辑。 |
 | 第一眼看不清产品，主按钮被动效抢走 | [Header](https://header.design/) 看主物、标题、导航与动作的位置 | 比较先展示结果和先让人操作。用真实长标题、手机窄屏和减少动效状态复测，确保第一步可直接触达。 |
 | 中段只有几张雷同的卖点卡，访客看不出区别 | [The Internet Designs](https://theinternetdesigns.com/) 按 Product、Interactions、Typography 等找局部表达 | 从真实样品、项目截图或可操作结果挑一种证据。检查切换前后哪项信息真的改变，手机点击能否代替悬停。 |
 | 设计想法明确，落到组件时不知道怎么做 | [Jiro](https://jiro.build/) 从 [功能区](https://jiro.build/components/features) 或 [模板](https://jiro.build/templates) 查结构 | 写成输入、状态、输出、失败与恢复。用当前技术栈和真实内容独立实现，核对操作结果与加载代价。 |
@@ -31,6 +31,11 @@
 
 例如包装站中段展示选中的袋型和真实规格，结尾将同款信息带进询价单。另一方向可以按包装用途进入。测试改选、错误数量、修正、返回后的产品和数量是否一致。若没有接口，标注本地草稿，不发真实询盘。
 
-## 来源状态
+## 来源核验
 
-2026-12-13 核对。Jiro、The Internet Designs 与 Footer 可读取公开目录文字。Jiro 的统计合并组件和整站模板，部分资源需付费。[Header 的第三方介绍](https://frontatlas.com/items/header-design/) 和 [Godly 的历史条目](https://godly.website/website/build-in-amsterdam-515) 仅作发现线索，两站首页本次未能直接核实。实际使用时重新检查可用性。没有将图库加入已通过视觉评审的案例计数。
+2026-12-14 在桌面浏览器按原网址打开，以下结果只反映此次公开访问。
+
+- [Header](https://header.design/) 可以打开。进入 Portfolio & Personal 可看设计师和开发者的首屏。回到 All，保持 Free + Pro，连续展开 Load more 直到按钮消失，按公开预览链接去重得到 185 个。排除了一个促销标题。只记录本次可见数量，不推断平台库存。[方案说明](https://header.design/pricing) 区分免费样例与付费范围。使用前复查权限。
+- [Godly](https://godly.website/) 本次跳转至 [Recent](https://recent.design/?ref=godly)。从 Websites 选择 [Portfolio](https://recent.design/websites?category=portfolio) 能抵达原作。主目录也有视频、图标和应用截图，研究整站时应先切换类别。不要把新旧入口重复计数，未核实逐项获奖情况。
+- 从该目录进入 [Harry Atkins](https://harryjatkins.com/) 可见项目名称、类别、年份、预览图及文本模式入口，便于同时比较多个项目。[Mike Matas](https://mikematas.com/) 让设备画面承担项目展示，突出单个产品界面。项目多时比较索引和大图两案，确认窄屏用户能看清真实成果且能快速换项。这里只记录桌面观察，未作两站的完整手机与交互评审。
+- 2026-12-13 已查阅 Jiro、The Internet Designs 与 Footer 的公开目录文字。Jiro 将组件和整站模板合并统计，部分资源需要付费。以上图库只供选取来源，不增加已通过视觉评审的案例计数。
