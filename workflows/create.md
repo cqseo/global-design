@@ -6,3 +6,7 @@ Input: one sentence or product brief. Use existing context first; infer reversib
 4. Design system: use real content, semantic tokens, typography with glyph/licensing checks, asset brief and component state matrix. Create working prototype and critical journey including empty/error/loading/confirmation as relevant. If asked for webpage deliver HTML/app, not a picture of UI.
 5. Separate rendered critique, fix and re-render. Expand to requested pages only when current design is accepted. Test mobile, keyboard, contrast, locale, export/payment/auth only if part of scope. Never fabricate working integrations.
 6. Deliver runnable website or project source and verified preview; deploy only with explicit authority and appropriate access. Keep facts/assumptions and unresolved dependencies visible.
+
+## Deliver the requested experience
+
+Apply [design to code](design-to-code.md). Keep both alternatives visible at the highest-risk point and recommend one. Unless the user specified a design-only checkpoint, implement the recommended path through its end state. Do not make the visitor choose tools or styles. Record required states in the per-project sheet and recheck changed areas on mobile. Share an exploratory, working preview even if a later acceptance gate remains open.

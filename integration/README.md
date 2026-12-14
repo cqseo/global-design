@@ -13,3 +13,11 @@ Audit only: "Use global-design to inspect this website; do not modify it."
 - ChatGPT: provide repo URL and connected repository/tool access or the relevant files. A public URL alone does not grant filesystem, browser or deployment capability.
 
 Use local `node <global-design-path>/engine/check.mjs <project-run.json>` if Node is present. Record actual host capability gaps. No unreviewed remote scripts or automatic paid tools. The host must run the workflow and verify evidence.
+
+## v3 项目接入
+
+把所需版本完整放到助手能读取的位置。使用支持项目说明的助手时，在已有项目说明中追加下面一段，将路径改成实际位置。不要覆盖其他项目规则。
+
+> 收到新建网站、改版或只审查的请求时，读取 /absolute/path/to/global-design/SKILL.md，并按该任务的工作流执行。先复用项目内容。默认推荐一种方向并推进到可运行候选，明确要求先看方案时停在该范围。审查只读，发布另需明确授权。
+
+之后只需要给一句想法或网址。命令行助手可在目标项目目录用 [start.mjs](../engine/README.md) 准备私有记录。不能执行命令时仍可依照工作流设计与交付，缺少的验证必须注明。
