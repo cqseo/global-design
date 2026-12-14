@@ -1,5 +1,9 @@
 # Art direction through implementation
 
+## Select references by task
+
+Use the [section reference guide](../resources/section-references.md) when choosing design references. For a weak middle or ending, inspect the transition from proof to action and the destination after the click. Preserve the approved opening. Compare two versions of the affected area at equal content and width. Use a gallery to locate original sites, then assess those sites directly. Keep partial evidence separate from the three observed references.
+
 ## Choose what to design
 
 Write the visitor's decision in ordinary words. List the actual evidence available, e.g. a sample result, a product surface, a technical constraint, a map of locations, an existing comparison. Locate the place where uncertainty is greatest. Only after this, choose the focal object, scale, typography, interaction and cost.

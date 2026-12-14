@@ -30,3 +30,7 @@ Use the actual page type from the workflow. All essential modules must have real
 ## Decision history
 
 For each substantial correction record scope, revision, viewport, defect, consequence, changed decision, recheck and remaining gaps. Store explicit feedback separately from inferred preferences. State where a different choice would be better. Keep customer evidence private.
+
+## Reference decisions
+
+For each adopted idea, record the discovery URL, original page, evidence available at desktop and mobile sizes, one design decision, its local use, what to omit and the observable test. For the last section include the preceding proof, the action and the state after it. Do not count gallery thumbnails as observed sites.
