@@ -13,3 +13,6 @@ Audit only: "Use global-design to inspect this website; do not modify it."
 - ChatGPT: provide repo URL and connected repository/tool access or the relevant files. A public URL alone does not grant filesystem, browser or deployment capability.
 
 Use local `node <global-design-path>/engine/check.mjs <project-run.json>` if Node is present. Record actual host capability gaps. No unreviewed remote scripts or automatic paid tools. The host must run the workflow and verify evidence.
+
+
+For an audit, follow [the read-only workflow](../workflows/audit.md). Check audit_ready for report completion. Any release integration must check release_ready explicitly, since exit code 0 is also used for a completed read-only audit.

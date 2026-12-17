@@ -1,5 +1,5 @@
 # Operating contract
-The production system has seven stages and two modes. It is executed by the host coding agent; role names are responsibilities, not automatically spawned agents. No paid API, browser, external skill runtime or deployment authority is assumed.
+Create and upgrade use the seven production stages. [Read-only audit](audit.md) uses intake, evidence collection and critique only. It cannot authorize release. It is executed by the host coding agent; role names are responsibilities, not automatically spawned agents. No paid API, browser, external skill runtime or deployment authority is assumed.
 
 | Stage | Deliverable | Gate |
 |---|---|---|
@@ -11,7 +11,7 @@ The production system has seven stages and two modes. It is executed by the host
 | Integration | complete requested scope and test matrix | task works and original functionality preserved |
 | Release | preview, decision log, reversible handoff | production release only with current explicit permission |
 
-Create a per-project run record using templates/production-run.json. Record a content hash, commit ID or stable candidate revision, and tie approval/test records to it; bump revision on materially changed candidate and rerun affected checks. Keep manifests/evidence locally unless approved for public sharing. `node engine/check.mjs <manifest>` reports the first blocked stage and all missing assertions. The checker does not open evidence files or detect false assertions; independently inspect them. Use manual verification if Node is unavailable. Partial previews can be delivered as unapproved candidates when appropriate, not represented as production-ready.
+For create or upgrade, create a per-project run record using templates/production-run.json. Record a content hash, commit ID or stable candidate revision, and tie approval/test records to it; bump revision on materially changed candidate and rerun affected checks. Keep manifests/evidence locally unless approved for public sharing. `node engine/check.mjs <manifest>` reports the first blocked stage and all missing assertions. The checker does not open evidence files or detect false assertions; independently inspect them. Use manual verification if Node is unavailable. Partial previews can be delivered as unapproved candidates when appropriate, not represented as production-ready.
 
 ## Design review loop
 A reviewer uses actual renders, not the builder's intentions. Assess subject fit, hierarchy, typography, composition, meaningful imagery, craft, density, mobile behavior and user path. Annotate specific region, issue, consequence, proposed correction and severity. Compare with observed references, not screenshot thumbnails. If no independent agent is available, present an explicit human review request after showing a working candidate; do not claim independence. Prior rejection must be addressed by a changed concept or targeted evidence-backed correction. After two failed rounds, stop repeating the same art direction; reevaluate the brief and assets.

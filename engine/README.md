@@ -1,10 +1,35 @@
-# Workflow checker (Node.js, no external packages)
-Copy templates/production-run.json into the target project's local run directory. Fill fields using actual evidence. Run:
-```sh
-node engine/check.mjs examples/aurelia-audit.json
-node engine/test.mjs
-```
-Exit 0 means required assertions for release are present; 2 means blocked (normal during design); 1 means malformed input or CLI failure. The checker outputs next, preview_ready, release_ready and all missing checks. It does not inspect URLs/screenshots, check that reviewers exist, launch skills, or publish. Example data marked synthetic is solely for testing, never real evidence. A user's explicit request for design does not by itself grant publish approval. For a new build baseline/preservation are not required, but actual integrations are tested in functional_review.
-Tests: the exact route/evaluate/fixtures function bodies were executed in an isolated JavaScript environment during authoring; 15/15 synthetic assertions passed. Node CLI wrapper and test module as files were not executed in that environment. Run both in Node to verify integration.
+# Local workflow tools
 
-2026-12-11: fetched check.mjs, test.mjs and original Aurelia manifest at commit 390b1421fc1d60b07ae0f568e9a8a6de8191d71d via GitHub connector and wrote them to a temporary directory on authorized server. Ran actual Node modules: test exit 0, 15/15 synthetic cases; original Aurelia gate exit 2 as expected. Direct raw GitHub download from server reset; connector-sourced transfer used instead. This verifies CLI integration of that revision, not visual acceptance.
+Use Node.js 20+ from the repository root. The checker, brief lookup, audit report and tests have no package dependencies. Live browser collection is a separate optional step.
+
+## Choose a workflow
+
+| Task | Start | What a successful check means |
+|---|---|---|
+| New build or upgrade | Copy [production-run.json](../templates/production-run.json) into the project's private run directory. Set mode to create or upgrade. | The declared release requirements are present for the candidate. |
+| Read-only review | Follow [audit.md](../workflows/audit.md). Run `node engine/audit.mjs init <capture-dir>` on [live-capture](../quality-assurance/live-capture.md) output. | Report fields and local evidence checks passed. Findings can remain open. |
+
+Run `node engine/check.mjs <manifest.json>` for either workflow. Check the mode and readiness fields in JSON. Exit 0 means the selected workflow is complete, 2 means blocked, 1 means invalid input or invocation. Release automation must explicitly require release_ready. Audit always returns false for release_ready and preview_ready. When using the module directly, pass `evaluate(run, manifestDirectory)` for audits.
+
+Create and upgrade check declarations only. They do not read the screenshots. Include three observed reference sites with parseable capture dates and different desktop/mobile paths. URLs on the same hostname count once, including www aliases. Confirm real independence and relevance manually. Record at least one nonblank critique note or a finding with evidence. If owner acceptance is inapplicable, set owner_approval_required to boolean false explicitly. Otherwise supply current acceptance. Rejection still blocks. Explicit publishing permission and rollback remain separate requirements.
+
+The historical [Aurelia example](../examples/aurelia-audit.json) is an upgrade proposal despite its filename. It remains blocked at research. Keep real project records private. No command here judges design quality, launches third-party skills, grants consent or deploys.
+
+## Retrieve project prompts
+
+```sh
+node engine/brief.mjs packaging en-US
+node engine/brief.mjs seo-utility ja-JP
+```
+
+Use exact IDs from [industry profiles](../industry-research/profiles.tsv) and [locales](../cultural-aesthetics/locale-index.tsv). Treat results as questions for discovery. No locale fallback or assumptions about a client's business.
+
+## Regression checks
+
+```sh
+node engine/test.mjs
+node --test engine/audit.test.mjs
+node engine/check.mjs examples/aurelia-audit.json  # expected exit 2
+```
+
+The tests use synthetic data and local temporary files. The old test-results.json records the original v2 run. For browser setup and limitations see [capture notes](../quality-assurance/live-capture.md).

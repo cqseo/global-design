@@ -9,13 +9,13 @@ Use one entrypoint. The user supplies a URL, a product idea, or existing project
 ## Route
 - Existing website visual upgrade: [workflows/upgrade.md](workflows/upgrade.md). Default lead: Anthropic frontend-design; Hallmark only when explicitly named for an existing design. Preserve business truth and existing functionality.
 - New website: [workflows/create.md](workflows/create.md). Default lead: Hallmark, or frontend-design when better suited and documented. Respect the actual upstream scope.
-- Audit-only: perform intake/research and critique without implementation or mutation. Report observed vs inferred.
+- Audit-only: follow [workflows/audit.md](workflows/audit.md) for a local report. Separate observations from inferences. Stop after review. Skip implementation and release stages.
 - Research collection: [research/protocol.md](research/protocol.md). Do not turn a design request into a collection task.
 
 Read [production operating contract](workflows/operating-contract.md) and [role routing](workflows/roles.md). Run `node engine/check.mjs <run.json>` when Node is available; it validates the workflow record, not beauty or external facts. When unavailable, apply the same gates manually and state the blocker.
 
-## Required execution
-1. Intake: identify audience, locale, primary job, evidence, platform, constraints, and scope. For redesign capture incumbent routes, critical integrations and desktop/mobile renderings before editing.
+## Required execution for create and upgrade
+1. Intake: where industry and locale match, use `node engine/brief.mjs <industry-id> <locale>` to retrieve prompts and verify them against project facts. Identify audience, locale, primary job, evidence, platform, constraints, and scope. For redesign capture incumbent routes, critical integrations and desktop/mobile renderings before editing.
 2. Research: retrieve real reference pages with at least three distinct relevant desktop/mobile visual records. Compare subject, hierarchy, scale, assets and tasks; no copying. Record blocked references. Source/text evidence is not rendered evidence.
 3. Direction: read actual chosen upstream skill at pinned revision, relevant references, and project truth. Compare two content-led compositions, not theme swaps. Choose an explicit visual thesis, typography roles, layout, imagery, motion rationale and tokens. Use templates/DESIGN.md and templates/production-run.json. Resolve facts and assets before making claims.
 4. Prototype: build an actual runnable representative page and critical interaction with genuine content. Capture desktop/mobile; inspect at full size. Do not substitute a generated screenshot for a working site. If visual research is blocked, any requested work must be marked exploratory, not approved.

@@ -59,3 +59,11 @@ Authorized network-enabled browser available. Inspected Aurelia desktop/mobile p
 
 ## V2.2 commercial prototype experiment (2026-12-11)
 Aurelia: inspected public treatment pages and actual phone booking destination. Two genuine homepage concepts authored as runnable HTML, tested in authorized remote Chromium, reviewed at 1440 and 390 and revised. Final revision 2 passed 10/10 scoped width/concept checks at 320/390/768/1024/1440. Actual screenshots reviewed; no independent approval, full flow/SEO/accessibility validation or approved commercial design. Same existing atmosphere asset limits both; replacement service and premises material needed. Prototype source/brand asset not committed to public research repo, only sanitized evidence and transferable gate. No live changes or new E3 cases.
+
+
+## V2.3 read-only reviews and project briefs (2026-12-17)
+
+- Added a separate [read-only workflow](workflows/audit.md) with local report and screenshot checks, review notes, explicit partial states and Chinese Markdown export. Open issues can be reported without requesting deployment permission.
+- Connected the industry and locale indexes to [brief lookup](engine/README.md). Verified generation across all 50 × 30 combinations. This measures coverage of the lookup, not validation of 1,500 markets.
+- Ran Node 24.24.0 locally. All 29 production scenarios and 8 review/CLI tests passed with synthetic inputs. The existing Aurelia proposal still exits 2 at research with identical JSON.
+- No new browser captures, client edits, independent design approvals or E3 admissions. Next verify the capture-to-report workflow with a permitted live browser and actual visual review.

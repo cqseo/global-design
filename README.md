@@ -1,4 +1,4 @@
-# Global Design v2 — 全球网站设计生产系统
+# Global Design v2.3 — 全球网站设计生产系统
 
 输入一个网站 URL 或产品需求，输出有品牌辨识度、可操作、经过真实视觉审查的网站。不是自动套模板，不是单纯设计资料合集。
 
@@ -8,14 +8,24 @@
 | 从零设计 | 产品想法 / 简短需求 | 行业与用户研究、品牌艺术指导、实际可运行网站 |
 | 只审查 | URL / 页面 | 证据化问题清单，不修改线上 |
  
-**入口：[SKILL.md](SKILL.md)** · [操作合同](workflows/operating-contract.md) · [旧站升级](workflows/upgrade.md) · [从零设计](workflows/create.md) · [职责路由](workflows/roles.md) · [接入方式](integration/README.md)
+**入口：[SKILL.md](SKILL.md)** · [操作合同](workflows/operating-contract.md) · [旧站升级](workflows/upgrade.md) · [从零设计](workflows/create.md) · [只读审查](workflows/audit.md) · [职责路由](workflows/roles.md) · [接入方式](integration/README.md)
 
-### 可执行验收
+### 快速开始
+
+用 Node.js 20 或更高版本在仓库根目录运行。以下命令不用安装额外依赖。
+
 ```sh
-node engine/check.mjs examples/aurelia-audit.json
+node engine/brief.mjs packaging en-US
+node engine/brief.mjs seo-utility ja-JP
 node engine/test.mjs
+node --test engine/audit.test.mjs
 ```
-[验收说明](engine/README.md) · [项目记录模板](templates/production-run.json) · [Aurelia 商业回归案例](design-studies/aurelia-redesign-regression.md)。验收程序检查记录完整性，不代替真实审美判断。当前版本为生产流程底座，尚未验证商业视觉成品，不是自动部署服务。
+
+- **准备设计**。从 [50 个行业](industry-research/profiles.tsv) 和 [30 个地区](cultural-aesthetics/locale-index.tsv) 选择 ID，生成页面顺序、业务证据、关键功能和本地化检查建议。请用项目资料核实。
+- **只审查网站**。按[只读审查步骤](workflows/audit.md)采集网页、填写观察并生成中文 Markdown 报告。浏览器采集另需 Puppeteer。证据不完整时仍能导出草稿。
+- **新建或改版**。复制[项目记录模板](templates/production-run.json)，用 `node engine/check.mjs <记录路径>` 验收。用 `node engine/check.mjs examples/aurelia-audit.json` 可复现[改版案例](design-studies/aurelia-redesign-regression.md)在研究阶段被拦截的结果，预期退出码为 2。
+
+[命令与验收说明](engine/README.md) · 只读审查通过不代表允许发布。视觉效果需要查看真实画面并独立复核。当前尚无获批的商业视觉成品。
 
 ## 原有设计知识库（继续保留）
 
