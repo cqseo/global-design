@@ -16,3 +16,15 @@ Use local `node <global-design-path>/engine/check.mjs <project-run.json>` if Nod
 
 
 For an audit, follow [the read-only workflow](../workflows/audit.md). Check audit_ready for report completion. Any release integration must check release_ready explicitly, since exit code 0 is also used for a completed read-only audit.
+
+## Portable product design skill
+
+For a compact installation keep these paths relative to one skill root. The assistant reads SKILL.md. It can work without Node by reading the references and tables directly.
+
+- SKILL.md and agents/openai.yaml
+- references/ and scripts/
+- industry-research/profiles.tsv and cultural-aesthetics/locale-index.tsv
+
+The complete repository adds historical studies, production templates and release checks. Use the compact package to create or iterate a working preview. Complete independent review and the release workflow separately. A URL alone gives no administrative access to the site.
+
+For a manual design prompt, run `node scripts/plan.mjs create custom auto "image converter"`. To check an existing site, follow [the local comparison procedure](../references/verify.md) for the same route and viewport. These helpers make no network requests and never submit a form.

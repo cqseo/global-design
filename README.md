@@ -1,13 +1,25 @@
-# Global Design v2.3 — 全球网站设计生产系统
+# Global Design v2.4 · 产品 UI/UX 设计技能包
 
-输入一个网站 URL 或产品需求，输出有品牌辨识度、可操作、经过真实视觉审查的网站。不是自动套模板，不是单纯设计资料合集。
+给出产品想法，得到能亲手试用的界面。提供老网站或项目代码，先找出用户完成任务时遇到的阻碍，再重构页面和交互。支持在明确要求时只做审查或设计方案。
 
-| 工作模式 | 输入 | 交付 |
-|---|---|---|
-| 现有网站审美升级 | URL / 项目源代码 | 保留业务功能的新版实际网页预览、审查与变更记录 |
-| 从零设计 | 产品想法 / 简短需求 | 行业与用户研究、品牌艺术指导、实际可运行网站 |
-| 只审查 | URL / 页面 | 证据化问题清单，不修改线上 |
- 
+### 可以直接这样说
+
+- “做一个面向美国用户的图片压缩工具。希望用户拖入多张图后能比较清晰度和体积，选好再批量下载。”
+- “帮我重构这个包装网站，让买家能按用途选袋型、比较规格并申请样品，保留现有产品网址、询价接口和埋点。先给预览。”
+- “只检查手机上的预约流程，列出最影响下单的问题，别改站。”
+
+### 使用方式
+
+将 [SKILL.md](SKILL.md) 作为支持技能的编程助手入口，或按[接入方式](integration/README.md)使用。助手负责读懂需求、选择构图、实现与测试。命令行工具提供辅助信息，单独运行不会生成网站或修改线上服务。
+
+| 可用资料 | 解决的问题 |
+|---|---|
+| [任务与构图](references/product.md) | 工具、商店、编辑器、采购和后台首屏该呈现什么 |
+| [旧站重构](references/redesign.md) | 哪些功能、数据、链接和搜索信息需要保留 |
+| [交互状态](references/interaction.md) | 如何处理错误、重试、撤销、键盘导航与手机输入 |
+| [实测与交付](references/verify.md) | 如何比较改前改后并检查主流程 |
+| [设计来源](references/sources.md) | 采用哪些开源设计经验及其适用范围 |
+
 **入口：[SKILL.md](SKILL.md)** · [操作合同](workflows/operating-contract.md) · [旧站升级](workflows/upgrade.md) · [从零设计](workflows/create.md) · [只读审查](workflows/audit.md) · [职责路由](workflows/roles.md) · [接入方式](integration/README.md)
 
 ### 快速开始
@@ -15,10 +27,11 @@
 用 Node.js 20 或更高版本在仓库根目录运行。以下命令不用安装额外依赖。
 
 ```sh
-node engine/brief.mjs packaging en-US
+node scripts/plan.mjs upgrade packaging en-US "选咖啡袋并申请打样"
+node scripts/plan.mjs create custom auto "图片压缩工具"
 node engine/brief.mjs seo-utility ja-JP
 node engine/test.mjs
-node --test engine/audit.test.mjs
+node --test engine/*.test.mjs
 ```
 
 - **准备设计**。从 [50 个行业](industry-research/profiles.tsv) 和 [30 个地区](cultural-aesthetics/locale-index.tsv) 选择 ID，生成页面顺序、业务证据、关键功能和本地化检查建议。请用项目资料核实。

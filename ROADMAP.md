@@ -67,3 +67,11 @@ Aurelia: inspected public treatment pages and actual phone booking destination. 
 - Connected the industry and locale indexes to [brief lookup](engine/README.md). Verified generation across all 50 × 30 combinations. This measures coverage of the lookup, not validation of 1,500 markets.
 - Ran Node 24.24.0 locally. All 29 production scenarios and 8 review/CLI tests passed with synthetic inputs. The existing Aurelia proposal still exits 2 at research with identical JSON.
 - No new browser captures, client edits, independent design approvals or E3 admissions. Next verify the capture-to-report workflow with a permitted live browser and actual visual review.
+
+## V2.4 product UI/UX skill (2026-12-17)
+
+The [entrypoint](SKILL.md) now starts with the user's task, chooses between distinct compositions, and calls for working interactions and recovery paths. Added the [portable package layout](integration/README.md), local planning and structural comparison tools, [source notes](references/sources.md) and a [v2.3 archive](archive/SKILL-v2.3.md).
+
+The experience tests exercise all industry/locale combinations, special task routing, a synthetic document and before/after comparisons. These are technical checks. Independent visual review, real device checks and business integration tests must happen for each candidate.
+
+Offline Chromium 138.0.7204.0 also ran [browser-smoke.mjs](engine/browser-smoke.mjs) at 320, 390, 768, 1024 and 1440px. Each run detected the removed sample link, missing hidden SKU field and unnamed button in a synthetic document. No live site changes.

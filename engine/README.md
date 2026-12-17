@@ -33,3 +33,7 @@ node engine/check.mjs examples/aurelia-audit.json  # expected exit 2
 ```
 
 The tests use synthetic data and local temporary files. The old test-results.json records the original v2 run. For browser setup and limitations see [capture notes](../quality-assurance/live-capture.md).
+
+## Product experience checks
+
+Run `node --test engine/*.test.mjs` for audit, planning and structural comparison tests. Where Playwright and Chromium are already available, run `node engine/browser-smoke.mjs` for offline DOM sampling and regression detection at five widths. Optionally set GD_CHROME_PATH to an existing compatible browser. The browser test uses only an in-memory fixture. It does not test a client site or replace visual review.

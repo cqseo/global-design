@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Design · 产品 UI/UX 设计"
+  short_description: "把产品想法做成可交互的界面，或保留业务功能重构旧站，兼顾手机、桌面与无障碍体验。"
+  default_prompt: "使用 $global-design，根据我的产品想法或旧站设计并实现可交互的界面，验证主流程、异常恢复和移动端体验。"
